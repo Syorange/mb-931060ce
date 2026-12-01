@@ -68,5 +68,19 @@
   "guid": "kaylee-2026-12-01-wn-am-09d63bc7",
   "pubDate": "Wed, 02 Dec 2026 00:44:44 +1000",
   "pubDate_iso": "2026-12-02T00:44:44.496244+10:00"
+ },
+ {
+  "id": "2026-12-02-brief",
+  "type": "brief",
+  "date": "2026-12-02",
+  "file": "2026-12-02-brief.mp3",
+  "title": "美股晨间新闻｜12月2日｜黄仁勋国会作证，白宫想入股Nvidia",
+  "desc": "Nvidia卷入政治漩涡、OpenAI烧钱超预期、Ukraine无人机让Russia变成柴油进口国，外加Fed加息警告和小行星采矿特稿。",
+  "link": null,
+  "bytes": 16773025,
+  "duration": "00:22:47",
+  "guid": "kaylee-2026-12-02-brief-5b4a16d4",
+  "pubDate": "Wed, 02 Dec 2026 07:08:56 +1000",
+  "pubDate_iso": "2026-12-02T07:08:56.646455+10:00"
  }
 ]
