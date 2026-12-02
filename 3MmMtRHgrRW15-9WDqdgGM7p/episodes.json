@@ -96,5 +96,19 @@
   "guid": "kaylee-2026-12-01-wn-pm-db95d946",
   "pubDate": "Wed, 02 Dec 2026 12:03:17 +1000",
   "pubDate_iso": "2026-12-02T12:03:17.195047+10:00"
+ },
+ {
+  "id": "2026-12-02-wn-am",
+  "type": "wn-am",
+  "date": "2026-12-02",
+  "file": "2026-12-02-wn-am.mp3",
+  "title": "What's News 中文版｜早间版 12月2日｜白宫拟对食品进行重大改革",
+  "desc": "Warren Buffett 于96岁去世。我们采访了与 Buffett 长期通信的《华尔街日报》记者 Jason Zweig。另外，白宫准备将超过60%的美国食品供应定义为超加工食品，卫生政策记者 Liz Essley Whyte 解释这些变化以及对学校和超市食品意味着什么。Major League Baseball 因劳资双方未能就薪资帽达成协议，开始停工闭门。\n原节目：WSJ What's News「White House Eyes Major Food Overhaul」（美东12月2日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/white-house-eyes-major-food-overhaul/8FD97B42-A708-4FA3-91D3-DF8936E268C2",
+  "link": "https://www.wsj.com/podcasts/whats-news/white-house-eyes-major-food-overhaul/8FD97B42-A708-4FA3-91D3-DF8936E268C2",
+  "bytes": 11806404,
+  "duration": "00:15:53",
+  "guid": "kaylee-2026-12-02-wn-am-9291233a",
+  "pubDate": "Thu, 03 Dec 2026 00:48:28 +1000",
+  "pubDate_iso": "2026-12-03T00:48:28.585273+10:00"
  }
 ]
