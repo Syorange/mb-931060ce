@@ -110,5 +110,19 @@
   "guid": "kaylee-2026-12-02-wn-am-9291233a",
   "pubDate": "Thu, 03 Dec 2026 00:48:28 +1000",
   "pubDate_iso": "2026-12-03T00:48:28.585273+10:00"
+ },
+ {
+  "id": "2026-12-03-brief",
+  "type": "brief",
+  "date": "2026-12-03",
+  "file": "2026-12-03-brief.mp3",
+  "title": "美股晨间新闻｜12月3日｜Meta租Google芯片：AI算力战换了打法",
+  "desc": "Meta向Google与Blackstone支持的Crux AI租芯片、Anthropic强势反弹与Nvidia听证、数据中心噪音诉讼、Mark Walter保险帝国被降级",
+  "link": null,
+  "bytes": 17611811,
+  "duration": "00:23:57",
+  "guid": "kaylee-2026-12-03-brief-b787f165",
+  "pubDate": "Thu, 03 Dec 2026 07:08:36 +1000",
+  "pubDate_iso": "2026-12-03T07:08:36.526264+10:00"
  }
 ]
