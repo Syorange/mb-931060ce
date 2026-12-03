@@ -138,5 +138,19 @@
   "guid": "kaylee-2026-12-03-wn-am-fd6af1f7",
   "pubDate": "Fri, 04 Dec 2026 00:46:40 +1000",
   "pubDate_iso": "2026-12-04T00:46:40.809379+10:00"
+ },
+ {
+  "id": "2026-12-04-brief",
+  "type": "brief",
+  "date": "2026-12-04",
+  "file": "2026-12-04-brief.mp3",
+  "title": "美股晨间新闻｜12月4日｜Huang国会承认芯片走私，Musk要合并SpaceX和Tesla",
+  "desc": "Jensen Huang参议院作证、SpaceX与Tesla赶在圣诞前谈合并、Claude卷入丹麦创业公司偷代码案，以及俄罗斯燃料补贴、Waymo、Meta硬件等快讯。",
+  "link": null,
+  "bytes": 17314047,
+  "duration": "00:23:32",
+  "guid": "kaylee-2026-12-04-brief-e2e5a3dd",
+  "pubDate": "Fri, 04 Dec 2026 07:10:52 +1000",
+  "pubDate_iso": "2026-12-04T07:10:52.586530+10:00"
  }
 ]
