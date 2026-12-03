@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-11-30-brief",
-  "type": "brief",
-  "date": "2026-11-30",
-  "file": "2026-11-30-brief.mp3",
-  "title": "美股晨间新闻｜11月30日｜黄仁勋复职后直面国会",
-  "desc": "Jensen Huang复职即迎国会质询、OPEC+按兵不动、德国无人机与欧洲重新武装，外加OpenAI反诉Apple、Google找SpaceX租算力",
-  "link": null,
-  "bytes": 16653788,
-  "duration": "00:22:37",
-  "guid": "kaylee-2026-11-30-brief-911f9a28",
-  "pubDate": "Mon, 30 Nov 2026 07:17:50 +1000",
-  "pubDate_iso": "2026-11-30T07:17:50.168977+10:00"
- },
- {
   "id": "2026-12-01-brief",
   "type": "brief",
   "date": "2026-12-01",
@@ -124,5 +110,19 @@
   "guid": "kaylee-2026-12-03-brief-b787f165",
   "pubDate": "Thu, 03 Dec 2026 07:08:36 +1000",
   "pubDate_iso": "2026-12-03T07:08:36.526264+10:00"
+ },
+ {
+  "id": "2026-12-02-wn-pm",
+  "type": "wn-pm",
+  "date": "2026-12-02",
+  "file": "2026-12-02-wn-pm.mp3",
+  "title": "What's News 中文版｜晚间版 12月2日｜AR-15 会改变最高法院对枪支权利的看法吗？",
+  "desc": "《华尔街日报》的 James Romoser 讨论，AR-15 在大规模枪击案中的角色可能如何影响保守派大法官，在最高法院一场关于美国人是否有权拥有半自动步枪的案件中。另外，记者 Collin Eaton 讲述 Trump 总统即将签署的两党能源立法将如何使石油公司、风电和太阳能供应商以及消费者受益，以及为什么有人反对。还有《华尔街日报》副市场编辑 Justin Baer 概述，在 Warren Buffett 去世后，Berkshire Hathaway 相对新任的 CEO Greg Abel 面临的挑战。\n原节目：WSJ What's News「Could the AR-15 Change How the Supreme Court Sees Gun Rights?」（美东12月2日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/could-the-ar-15-change-how-the-supreme-court-sees-gun-rights/A56A51D0-E5B1-4E3D-9982-BA922A949EC5",
+  "link": "https://www.wsj.com/podcasts/whats-news/could-the-ar-15-change-how-the-supreme-court-sees-gun-rights/A56A51D0-E5B1-4E3D-9982-BA922A949EC5",
+  "bytes": 9566163,
+  "duration": "00:12:47",
+  "guid": "kaylee-2026-12-02-wn-pm-0599cce9",
+  "pubDate": "Thu, 03 Dec 2026 12:06:48 +1000",
+  "pubDate_iso": "2026-12-03T12:06:48.770761+10:00"
  }
 ]
