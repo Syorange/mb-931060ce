@@ -124,5 +124,19 @@
   "guid": "kaylee-2026-12-02-wn-pm-0599cce9",
   "pubDate": "Thu, 03 Dec 2026 12:06:48 +1000",
   "pubDate_iso": "2026-12-03T12:06:48.770761+10:00"
+ },
+ {
+  "id": "2026-12-03-wn-am",
+  "type": "wn-am",
+  "date": "2026-12-03",
+  "file": "2026-12-03-wn-am.mp3",
+  "title": "What's News 中文版｜早间版 12月3日｜AI 会不会带来 Bitcoin 的末日？",
+  "desc": "Bitcoin 在有关 AI 密码学突破可能危及数字货币底层加密的警告之后，跌至两年低点。另外，Flock 裁掉超过四分之一的员工，美国人仍在抵制其监控工具。《华尔街日报》记者 Yaroslav Trofimov 报道，欧洲领导人为什么认为美国拥有的社交媒体平台出现了新的危险。\n原节目：WSJ What's News「Could AI Usher In Bitcoin Doomsday?」（美东12月3日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/could-ai-usher-in-bitcoin-doomsday/90CA85DE-7161-4176-8654-5F2DCBAAEF30",
+  "link": "https://www.wsj.com/podcasts/whats-news/could-ai-usher-in-bitcoin-doomsday/90CA85DE-7161-4176-8654-5F2DCBAAEF30",
+  "bytes": 11191318,
+  "duration": "00:15:02",
+  "guid": "kaylee-2026-12-03-wn-am-fd6af1f7",
+  "pubDate": "Fri, 04 Dec 2026 00:46:40 +1000",
+  "pubDate_iso": "2026-12-04T00:46:40.809379+10:00"
  }
 ]
