@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-11-30-wn-pm",
-  "type": "wn-pm",
-  "date": "2026-11-30",
-  "file": "2026-11-30-wn-pm.mp3",
-  "title": "What's News 中文版｜晚间版 11月30日｜大规模出走正让 Cuba 的经济危机雪上加霜",
-  "desc": "不断加码的美国制裁和燃料短缺重创了 Cuba 的经济，促使古巴人成群离开。《华尔街日报》高级视频记者 Roberto Ferdman 近日走访 Cuba，了解谁离开了，以及留下的人过着怎样的生活。另外，Israel 同意允许一支国际部队进入 Gaza；此前在美国囤积铜的金属交易商，如今正急着把铜运往 China。\n原节目：WSJ What's News「A Mass Exodus Is Making Cuba’s Economic Crisis Even Worse」（美东11月30日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/a-mass-exodus-is-making-cubas-economic-crisis-even-worse/4D2FFD93-27D9-4D4C-BB65-68FF60000F4E",
-  "link": "https://www.wsj.com/podcasts/whats-news/a-mass-exodus-is-making-cubas-economic-crisis-even-worse/4D2FFD93-27D9-4D4C-BB65-68FF60000F4E",
-  "bytes": 9078031,
-  "duration": "00:12:06",
-  "guid": "kaylee-2026-11-30-wn-pm-09c42633",
-  "pubDate": "Tue, 01 Dec 2026 12:00:14 +1000",
-  "pubDate_iso": "2026-12-01T12:00:14.537283+10:00"
- },
- {
   "id": "2026-12-01-wn-am",
   "type": "wn-am",
   "date": "2026-12-01",
@@ -138,5 +124,19 @@
   "guid": "kaylee-2026-12-03-wn-pm-bd11e5a0",
   "pubDate": "Fri, 04 Dec 2026 11:59:00 +1000",
   "pubDate_iso": "2026-12-04T11:59:00.292291+10:00"
+ },
+ {
+  "id": "2026-12-04-wn-am",
+  "type": "wn-am",
+  "date": "2026-12-04",
+  "file": "2026-12-04-wn-am.mp3",
+  "title": "What's News 中文版｜早间版 12月4日｜这个州正全力押注数据中心",
+  "desc": "科技股再度出现紧张情绪，OpenAI 的收入未达目标，可能上市前赶上 Anthropic 的计划受挫。另外，在 Louisiana 全力推进数据中心建设之际，记者 Rachel Wolfe 走访了受到这一浪潮冲击的当地居民。《华尔街日报》Arts in Review 副主编 Brian P. Kelly 则盘点了本周最佳的电视、电影和音乐推荐。\n原节目：WSJ What's News「The State Going All-In on Data Centers」（美东12月4日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/the-state-going-all-in-on-data-centers/7A9DA237-1B03-4233-BEF4-55023093DA62",
+  "link": "https://www.wsj.com/podcasts/whats-news/the-state-going-all-in-on-data-centers/7A9DA237-1B03-4233-BEF4-55023093DA62",
+  "bytes": 10000562,
+  "duration": "00:13:23",
+  "guid": "kaylee-2026-12-04-wn-am-c8acc6ad",
+  "pubDate": "Sat, 05 Dec 2026 00:41:35 +1000",
+  "pubDate_iso": "2026-12-05T00:41:35.456679+10:00"
  }
 ]
