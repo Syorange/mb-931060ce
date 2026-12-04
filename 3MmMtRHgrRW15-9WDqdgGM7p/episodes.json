@@ -1,33 +1,5 @@
 [
  {
-  "id": "2026-12-01-brief",
-  "type": "brief",
-  "date": "2026-12-01",
-  "file": "2026-12-01-brief.mp3",
-  "title": "美股晨间新闻｜12月1日｜Anthropic主动给AI踩刹车，SpaceX无缘Golden Dome拦截器",
-  "desc": "Anthropic推迟下一代模型、呼吁政府可叫停AI；SpaceX在Golden Dome竞赛出局；Bitcoin最差一个月与加密富豪的长寿生意；China收紧资本外流与机器人出口。",
-  "link": null,
-  "bytes": 17174441,
-  "duration": "00:23:20",
-  "guid": "kaylee-2026-12-01-brief-bbd725a8",
-  "pubDate": "Tue, 01 Dec 2026 07:18:02 +1000",
-  "pubDate_iso": "2026-12-01T07:18:02.845532+10:00"
- },
- {
-  "id": "2026-11-30-wn-am",
-  "type": "wn-am",
-  "date": "2026-11-30",
-  "file": "2026-11-30-wn-am.mp3",
-  "title": "What's News 中文版｜早间版 11月30日｜SpaceX 与 Tesla 接近达成3万亿美元超级并购",
-  "desc": "SpaceX 和 Tesla 正朝合并更近一步，这将整合 Elon Musk 的商业帝国。《华尔街日报》记者 Ben Dummett 详细讲述这可能成为有史以来规模最大的企业联姻。另外，Nvidia CEO Jensen Huang 前往 Washington D.C. 出席多场听证会；去年遭无人机袭击后，乌克兰的 Chornobyl 核电站急需修复。\n原节目：WSJ What's News「SpaceX and Tesla Near $3 Trillion Mega-Merger」（美东11月30日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/spacex-and-tesla-near-3-trillion-mega-merger/A98E37F1-FA67-4D86-90C6-1B34C4AEF03F",
-  "link": "https://www.wsj.com/podcasts/whats-news/spacex-and-tesla-near-3-trillion-mega-merger/A98E37F1-FA67-4D86-90C6-1B34C4AEF03F",
-  "bytes": 10750859,
-  "duration": "00:14:25",
-  "guid": "kaylee-2026-11-30-wn-am-cc443f5a",
-  "pubDate": "Tue, 01 Dec 2026 07:41:07 +1000",
-  "pubDate_iso": "2026-12-01T07:41:07.199140+10:00"
- },
- {
   "id": "2026-11-30-wn-pm",
   "type": "wn-pm",
   "date": "2026-11-30",
@@ -152,5 +124,19 @@
   "guid": "kaylee-2026-12-04-brief-e2e5a3dd",
   "pubDate": "Fri, 04 Dec 2026 07:10:52 +1000",
   "pubDate_iso": "2026-12-04T07:10:52.586530+10:00"
+ },
+ {
+  "id": "2026-12-03-wn-pm",
+  "type": "wn-pm",
+  "date": "2026-12-03",
+  "file": "2026-12-03-wn-pm.mp3",
+  "title": "What's News 中文版｜晚间版 12月3日｜Nvidia 的 Jensen Huang 在 Capitol Hill 的艰难一天",
+  "desc": "议员们质询这家 AI 芯片公司的首席执行官 Jensen Huang，将其描绘成一位将国家安全置于危险之中的无能领导者。另外，多个州正着手整治机场附近加油站抬高油价的问题，《华尔街日报》的 Owen Tucker-Smith 解释为何此事并不简单、以及他们正在采取哪些措施。国务卿 Marco Rubio 表示，俄罗斯对乌克兰和平协议并不是认真的，这与 Trump 政府中其他人的说法相矛盾。\n原节目：WSJ What's News「A Bruising Day on Capitol Hill for Nvidia’s Jensen Huang」（美东12月3日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/a-bruising-day-on-capitol-hill-for-nvidias-jensen-huang/0335304E-6175-41F6-B0AE-2F8755DD1E2E",
+  "link": "https://www.wsj.com/podcasts/whats-news/a-bruising-day-on-capitol-hill-for-nvidias-jensen-huang/0335304E-6175-41F6-B0AE-2F8755DD1E2E",
+  "bytes": 7287388,
+  "duration": "00:09:37",
+  "guid": "kaylee-2026-12-03-wn-pm-bd11e5a0",
+  "pubDate": "Fri, 04 Dec 2026 11:59:00 +1000",
+  "pubDate_iso": "2026-12-04T11:59:00.292291+10:00"
  }
 ]
