@@ -110,5 +110,19 @@
   "guid": "kaylee-2026-12-04-wn-pm-54c306dc",
   "pubDate": "Sat, 05 Dec 2026 12:08:07 +1000",
   "pubDate_iso": "2026-12-05T12:08:07.009728+10:00"
+ },
+ {
+  "id": "2026-12-05-wn-sat",
+  "type": "wn-sat",
+  "date": "2026-12-05",
+  "file": "2026-12-05-wn-sat.mp3",
+  "title": "What's News 中文版｜周六市场版 12月5日｜Nvidia 掌门人面对国会，AI 警告拖累加密货币，SpaceX 与 Tesla 或将合并？",
+  "desc": "Jensen Huang 的证词如何影响了 Nvidia 的股价？AI 会不会颠覆加密货币世界？另外，Tesla 与 SpaceX 的合并是否已近在眼前？主持人 Imani Moise 盘点本周最大的股价波动，以及推动这些波动的新闻。\n原节目：WSJ What's News「What’s News in Markets: Nvidia Chief Faces Congress, AI Warning Weighs on Crypto, SpaceX and Tesla to Merge?」（美东12月5日 sat）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/whats-news-in-markets-nvidia-chief-faces-congress-ai-warning-weighs-on-crypto-spacex-and-tesla-to-merge/B5EEC3F4-E972-45E9-B0C9-6369968867DB",
+  "link": "https://www.wsj.com/podcasts/whats-news/whats-news-in-markets-nvidia-chief-faces-congress-ai-warning-weighs-on-crypto-spacex-and-tesla-to-merge/B5EEC3F4-E972-45E9-B0C9-6369968867DB",
+  "bytes": 4157888,
+  "duration": "00:05:16",
+  "guid": "kaylee-2026-12-05-wn-sat-d88a2c31",
+  "pubDate": "Sun, 06 Dec 2026 00:39:22 +1000",
+  "pubDate_iso": "2026-12-06T00:39:22.993589+10:00"
  }
 ]
