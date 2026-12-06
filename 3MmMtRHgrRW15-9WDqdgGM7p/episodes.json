@@ -1,61 +1,5 @@
 [
  {
-  "id": "2026-12-02-wn-am",
-  "type": "wn-am",
-  "date": "2026-12-02",
-  "file": "2026-12-02-wn-am.mp3",
-  "title": "What's News 中文版｜早间版 12月2日｜白宫拟对食品进行重大改革",
-  "desc": "Warren Buffett 于96岁去世。我们采访了与 Buffett 长期通信的《华尔街日报》记者 Jason Zweig。另外，白宫准备将超过60%的美国食品供应定义为超加工食品，卫生政策记者 Liz Essley Whyte 解释这些变化以及对学校和超市食品意味着什么。Major League Baseball 因劳资双方未能就薪资帽达成协议，开始停工闭门。\n原节目：WSJ What's News「White House Eyes Major Food Overhaul」（美东12月2日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/white-house-eyes-major-food-overhaul/8FD97B42-A708-4FA3-91D3-DF8936E268C2",
-  "link": "https://www.wsj.com/podcasts/whats-news/white-house-eyes-major-food-overhaul/8FD97B42-A708-4FA3-91D3-DF8936E268C2",
-  "bytes": 11806404,
-  "duration": "00:15:53",
-  "guid": "kaylee-2026-12-02-wn-am-9291233a",
-  "pubDate": "Thu, 03 Dec 2026 00:48:28 +1000",
-  "pubDate_iso": "2026-12-03T00:48:28.585273+10:00"
- },
- {
-  "id": "2026-12-03-brief",
-  "type": "brief",
-  "date": "2026-12-03",
-  "file": "2026-12-03-brief.mp3",
-  "title": "美股晨间新闻｜12月3日｜Meta租Google芯片：AI算力战换了打法",
-  "desc": "Meta向Google与Blackstone支持的Crux AI租芯片、Anthropic强势反弹与Nvidia听证、数据中心噪音诉讼、Mark Walter保险帝国被降级",
-  "link": null,
-  "bytes": 17611811,
-  "duration": "00:23:57",
-  "guid": "kaylee-2026-12-03-brief-b787f165",
-  "pubDate": "Thu, 03 Dec 2026 07:08:36 +1000",
-  "pubDate_iso": "2026-12-03T07:08:36.526264+10:00"
- },
- {
-  "id": "2026-12-02-wn-pm",
-  "type": "wn-pm",
-  "date": "2026-12-02",
-  "file": "2026-12-02-wn-pm.mp3",
-  "title": "What's News 中文版｜晚间版 12月2日｜AR-15 会改变最高法院对枪支权利的看法吗？",
-  "desc": "《华尔街日报》的 James Romoser 讨论，AR-15 在大规模枪击案中的角色可能如何影响保守派大法官，在最高法院一场关于美国人是否有权拥有半自动步枪的案件中。另外，记者 Collin Eaton 讲述 Trump 总统即将签署的两党能源立法将如何使石油公司、风电和太阳能供应商以及消费者受益，以及为什么有人反对。还有《华尔街日报》副市场编辑 Justin Baer 概述，在 Warren Buffett 去世后，Berkshire Hathaway 相对新任的 CEO Greg Abel 面临的挑战。\n原节目：WSJ What's News「Could the AR-15 Change How the Supreme Court Sees Gun Rights?」（美东12月2日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/could-the-ar-15-change-how-the-supreme-court-sees-gun-rights/A56A51D0-E5B1-4E3D-9982-BA922A949EC5",
-  "link": "https://www.wsj.com/podcasts/whats-news/could-the-ar-15-change-how-the-supreme-court-sees-gun-rights/A56A51D0-E5B1-4E3D-9982-BA922A949EC5",
-  "bytes": 9566163,
-  "duration": "00:12:47",
-  "guid": "kaylee-2026-12-02-wn-pm-0599cce9",
-  "pubDate": "Thu, 03 Dec 2026 12:06:48 +1000",
-  "pubDate_iso": "2026-12-03T12:06:48.770761+10:00"
- },
- {
-  "id": "2026-12-03-wn-am",
-  "type": "wn-am",
-  "date": "2026-12-03",
-  "file": "2026-12-03-wn-am.mp3",
-  "title": "What's News 中文版｜早间版 12月3日｜AI 会不会带来 Bitcoin 的末日？",
-  "desc": "Bitcoin 在有关 AI 密码学突破可能危及数字货币底层加密的警告之后，跌至两年低点。另外，Flock 裁掉超过四分之一的员工，美国人仍在抵制其监控工具。《华尔街日报》记者 Yaroslav Trofimov 报道，欧洲领导人为什么认为美国拥有的社交媒体平台出现了新的危险。\n原节目：WSJ What's News「Could AI Usher In Bitcoin Doomsday?」（美东12月3日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/could-ai-usher-in-bitcoin-doomsday/90CA85DE-7161-4176-8654-5F2DCBAAEF30",
-  "link": "https://www.wsj.com/podcasts/whats-news/could-ai-usher-in-bitcoin-doomsday/90CA85DE-7161-4176-8654-5F2DCBAAEF30",
-  "bytes": 11191318,
-  "duration": "00:15:02",
-  "guid": "kaylee-2026-12-03-wn-am-fd6af1f7",
-  "pubDate": "Fri, 04 Dec 2026 00:46:40 +1000",
-  "pubDate_iso": "2026-12-04T00:46:40.809379+10:00"
- },
- {
   "id": "2026-12-04-brief",
   "type": "brief",
   "date": "2026-12-04",
@@ -124,5 +68,19 @@
   "guid": "kaylee-2026-12-05-wn-sat-d88a2c31",
   "pubDate": "Sun, 06 Dec 2026 00:39:22 +1000",
   "pubDate_iso": "2026-12-06T00:39:22.993589+10:00"
+ },
+ {
+  "id": "2026-12-06-wn-sun",
+  "type": "wn-sun",
+  "date": "2026-12-06",
+  "file": "2026-12-06-wn-sun.mp3",
+  "title": "What's News 中文版｜周日特别版 12月6日｜多年报道 Warren Buffett 背后的那些故事",
+  "desc": "作为世界上最著名的投资者，Warren Buffett 让很多人觉得自己了解他。《华尔街日报》的记者们确实了解他——在 Buffett 上周去世、享年96岁之前，记者们已经报道他和他的公司 Berkshire Hathaway 长达数十年。在这场由市场新闻编辑 Justin Baer 主持的圆桌讨论中，专栏作家 Jason Zweig、前记者 Karen Langley 和记者 Krystal Hur 分享了他们如何结识 Buffett，并讨论他留下的遗产。\n原节目：WSJ What's News「The Stories Behind Years of Covering Warren Buffett」（美东12月6日 sun）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/the-stories-behind-years-of-covering-warren-buffett/76AA2C06-55C4-4C4B-B367-41E7BD188D83",
+  "link": "https://www.wsj.com/podcasts/whats-news/the-stories-behind-years-of-covering-warren-buffett/76AA2C06-55C4-4C4B-B367-41E7BD188D83",
+  "bytes": 13284763,
+  "duration": "00:17:56",
+  "guid": "kaylee-2026-12-06-wn-sun-57bc43bb",
+  "pubDate": "Mon, 07 Dec 2026 00:49:00 +1000",
+  "pubDate_iso": "2026-12-07T00:49:00.946464+10:00"
  }
 ]
