@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-04-brief",
-  "type": "brief",
-  "date": "2026-12-04",
-  "file": "2026-12-04-brief.mp3",
-  "title": "美股晨间新闻｜12月4日｜Huang国会承认芯片走私，Musk要合并SpaceX和Tesla",
-  "desc": "Jensen Huang参议院作证、SpaceX与Tesla赶在圣诞前谈合并、Claude卷入丹麦创业公司偷代码案，以及俄罗斯燃料补贴、Waymo、Meta硬件等快讯。",
-  "link": null,
-  "bytes": 17314047,
-  "duration": "00:23:32",
-  "guid": "kaylee-2026-12-04-brief-e2e5a3dd",
-  "pubDate": "Fri, 04 Dec 2026 07:10:52 +1000",
-  "pubDate_iso": "2026-12-04T07:10:52.586530+10:00"
- },
- {
   "id": "2026-12-03-wn-pm",
   "type": "wn-pm",
   "date": "2026-12-03",
@@ -82,5 +68,19 @@
   "guid": "kaylee-2026-12-06-wn-sun-57bc43bb",
   "pubDate": "Mon, 07 Dec 2026 00:49:00 +1000",
   "pubDate_iso": "2026-12-07T00:49:00.946464+10:00"
+ },
+ {
+  "id": "2026-12-07-brief",
+  "type": "brief",
+  "date": "2026-12-07",
+  "file": "2026-12-07-brief.mp3",
+  "title": "美股晨间新闻｜12月7日｜Iran石油收入将归零，AI撼动加密地基",
+  "desc": "Iran石油命脉被掐断、Anthropic与OpenAI联手警告加密漏洞、Gojek创始人落难记，以及本周Fed决议前的Trump施压。",
+  "link": null,
+  "bytes": 17621810,
+  "duration": "00:23:57",
+  "guid": "kaylee-2026-12-07-brief-f43844c7",
+  "pubDate": "Mon, 07 Dec 2026 07:13:48 +1000",
+  "pubDate_iso": "2026-12-07T07:13:48.860575+10:00"
  }
 ]

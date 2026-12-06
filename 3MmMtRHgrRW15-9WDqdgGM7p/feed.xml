@@ -13,7 +13,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 07 Dec 2026 00:49:01 +1000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:13:48 +1000</lastBuildDate>
+    <item>
+      <title>美股晨间新闻｜12月7日｜Iran石油收入将归零，AI撼动加密地基</title>
+      <description>Iran石油命脉被掐断、Anthropic与OpenAI联手警告加密漏洞、Gojek创始人落难记，以及本周Fed决议前的Trump施压。</description>
+      <itunes:summary>Iran石油命脉被掐断、Anthropic与OpenAI联手警告加密漏洞、Gojek创始人落难记，以及本周Fed决议前的Trump施压。</itunes:summary>
+      <content:encoded><![CDATA[Iran石油命脉被掐断、Anthropic与OpenAI联手警告加密漏洞、Gojek创始人落难记，以及本周Fed决议前的Trump施压。]]></content:encoded>
+      <enclosure url="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/ep/2026-12-07-brief.mp3" length="17621810" type="audio/mpeg"/>
+      <guid isPermaLink="false">kaylee-2026-12-07-brief-f43844c7</guid>
+      <pubDate>Mon, 07 Dec 2026 07:13:48 +1000</pubDate>
+      <itunes:duration>00:23:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
+    </item>
     <item>
       <title>What&#x27;s News 中文版｜周日特别版 12月6日｜多年报道 Warren Buffett 背后的那些故事</title>
       <description>作为世界上最著名的投资者，Warren Buffett 让很多人觉得自己了解他。《华尔街日报》的记者们确实了解他——在 Buffett 上周去世、享年96岁之前，记者们已经报道他和他的公司 Berkshire Hathaway 长达数十年。在这场由市场新闻编辑 Justin Baer 主持的圆桌讨论中，专栏作家 Jason Zweig、前记者 Karen Langley 和记者 Krystal Hur 分享了他们如何结识 Buffett，并讨论他留下的遗产。
@@ -85,19 +98,6 @@
       <guid isPermaLink="false">kaylee-2026-12-03-wn-pm-bd11e5a0</guid>
       <pubDate>Fri, 04 Dec 2026 11:59:00 +1000</pubDate>
       <itunes:duration>00:09:37</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
-    </item>
-    <item>
-      <title>美股晨间新闻｜12月4日｜Huang国会承认芯片走私，Musk要合并SpaceX和Tesla</title>
-      <description>Jensen Huang参议院作证、SpaceX与Tesla赶在圣诞前谈合并、Claude卷入丹麦创业公司偷代码案，以及俄罗斯燃料补贴、Waymo、Meta硬件等快讯。</description>
-      <itunes:summary>Jensen Huang参议院作证、SpaceX与Tesla赶在圣诞前谈合并、Claude卷入丹麦创业公司偷代码案，以及俄罗斯燃料补贴、Waymo、Meta硬件等快讯。</itunes:summary>
-      <content:encoded><![CDATA[Jensen Huang参议院作证、SpaceX与Tesla赶在圣诞前谈合并、Claude卷入丹麦创业公司偷代码案，以及俄罗斯燃料补贴、Waymo、Meta硬件等快讯。]]></content:encoded>
-      <enclosure url="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/ep/2026-12-04-brief.mp3" length="17314047" type="audio/mpeg"/>
-      <guid isPermaLink="false">kaylee-2026-12-04-brief-e2e5a3dd</guid>
-      <pubDate>Fri, 04 Dec 2026 07:10:52 +1000</pubDate>
-      <itunes:duration>00:23:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
