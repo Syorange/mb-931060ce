@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-05-wn-sat",
-  "type": "wn-sat",
-  "date": "2026-12-05",
-  "file": "2026-12-05-wn-sat.mp3",
-  "title": "What's News 中文版｜周六市场版 12月5日｜Nvidia 掌门人面对国会，AI 警告拖累加密货币，SpaceX 与 Tesla 或将合并？",
-  "desc": "Jensen Huang 的证词如何影响了 Nvidia 的股价？AI 会不会颠覆加密货币世界？另外，Tesla 与 SpaceX 的合并是否已近在眼前？主持人 Imani Moise 盘点本周最大的股价波动，以及推动这些波动的新闻。\n原节目：WSJ What's News「What’s News in Markets: Nvidia Chief Faces Congress, AI Warning Weighs on Crypto, SpaceX and Tesla to Merge?」（美东12月5日 sat）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/whats-news-in-markets-nvidia-chief-faces-congress-ai-warning-weighs-on-crypto-spacex-and-tesla-to-merge/B5EEC3F4-E972-45E9-B0C9-6369968867DB",
-  "link": "https://www.wsj.com/podcasts/whats-news/whats-news-in-markets-nvidia-chief-faces-congress-ai-warning-weighs-on-crypto-spacex-and-tesla-to-merge/B5EEC3F4-E972-45E9-B0C9-6369968867DB",
-  "bytes": 4157888,
-  "duration": "00:05:16",
-  "guid": "kaylee-2026-12-05-wn-sat-d88a2c31",
-  "pubDate": "Sun, 06 Dec 2026 00:39:22 +1000",
-  "pubDate_iso": "2026-12-06T00:39:22.993589+10:00"
- },
- {
   "id": "2026-12-06-wn-sun",
   "type": "wn-sun",
   "date": "2026-12-06",
@@ -82,5 +68,19 @@
   "guid": "kaylee-2026-12-07-wn-pm-d36af24e",
   "pubDate": "Tue, 08 Dec 2026 12:08:08 +1000",
   "pubDate_iso": "2026-12-08T12:08:08.139777+10:00"
+ },
+ {
+  "id": "2026-12-09-wn-am",
+  "type": "wn-am",
+  "date": "2026-12-09",
+  "file": "2026-12-09-wn-am.mp3",
+  "title": "What's News 中文版｜早间版 12月9日｜又一次政府停摆迫在眉睫",
+  "desc": "如果国会无法在周五最后期限前就政府拨款达成一致，国防部长 Pete Hegseth 正准备停止对乌克兰的全部支持，并从欧洲撤出数千名士兵。另外，随着数据中心吸走芯片供应，汽车制造商在为又一次芯片短缺做准备。记者 Sune Rasmussen 解释，欧洲为何要与美国和中国较量，重新投入太空竞赛。\n原节目：WSJ What's News「Another Government Shutdown Looms」（美东12月9日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/another-government-shutdown-looms/078425BB-D8DF-42CE-B9D8-DDC23DD87DE5",
+  "link": "https://www.wsj.com/podcasts/whats-news/another-government-shutdown-looms/078425BB-D8DF-42CE-B9D8-DDC23DD87DE5",
+  "bytes": 8721843,
+  "duration": "00:11:36",
+  "guid": "kaylee-2026-12-09-wn-am-34a6ddda",
+  "pubDate": "Wed, 09 Dec 2026 00:44:45 +1000",
+  "pubDate_iso": "2026-12-09T00:44:45.677691+10:00"
  }
 ]
