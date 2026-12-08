@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-04-wn-pm",
-  "type": "wn-pm",
-  "date": "2026-12-04",
-  "file": "2026-12-04-wn-pm.mp3",
-  "title": "What's News 中文版｜晚间版 12月4日｜美国11月就业岗位自7月以来首次减少",
-  "desc": "美国上月出人意料地减少了6,000个就业岗位。《华尔街日报》经济新闻副主编 Ashby Jones 解释，为何经济学家认为就业市场尽管招聘疲软但仍保持稳定，以及为何投资者仍预计美联储将在下周加息。另外，Trump 总统前顾问 John Bolton 因不当处理机密信息被判入狱六个月；记者 Chao Deng 报道，民主党计划收紧 Arizona 规模庞大的学校代金券项目。\n原节目：WSJ What's News「U.S. Lost Jobs in November for the First Time Since July」（美东12月4日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/us-lost-jobs-in-november-for-the-first-time-since-july/A6E4B7A5-2E3C-4799-B601-4D7AD3F299E6",
-  "link": "https://www.wsj.com/podcasts/whats-news/us-lost-jobs-in-november-for-the-first-time-since-july/A6E4B7A5-2E3C-4799-B601-4D7AD3F299E6",
-  "bytes": 9070236,
-  "duration": "00:12:05",
-  "guid": "kaylee-2026-12-04-wn-pm-54c306dc",
-  "pubDate": "Sat, 05 Dec 2026 12:08:07 +1000",
-  "pubDate_iso": "2026-12-05T12:08:07.009728+10:00"
- },
- {
   "id": "2026-12-05-wn-sat",
   "type": "wn-sat",
   "date": "2026-12-05",
@@ -82,5 +68,19 @@
   "guid": "kaylee-2026-12-08-brief-18b58c7e",
   "pubDate": "Tue, 08 Dec 2026 07:13:10 +1000",
   "pubDate_iso": "2026-12-08T07:13:10.147109+10:00"
+ },
+ {
+  "id": "2026-12-07-wn-pm",
+  "type": "wn-pm",
+  "date": "2026-12-07",
+  "file": "2026-12-07-wn-pm.mp3",
+  "title": "What's News 中文版｜晚间版 12月7日｜SpaceX 与 Tesla 的合并谈判为何破裂",
+  "desc": "Tesla 和 SpaceX 已结束本可能成为史上最大规模的合并谈判。《华尔街日报》记者 Becky Peterson 讨论估值为何是主要分歧，以及合并谈判是否真的已经告终。另外，Waymo 在 robotaxi 竞赛中领先，车辆已进入美国14个城市，但《华尔街日报》的 Esther Fung 解释，该公司最近遇到的一些问题可能会给整个行业泼冷水。公寓楼业主也难以偿还未来十年到期的1.8万亿美元债务。《华尔街日报》房地产记者 Peter Grant 谈及这为何最近导致 Indiana 一家银行倒闭。\n原节目：WSJ What's News「Why the Merger Talks Between SpaceX Tesla Fell Apart」（美东12月7日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/why-the-merger-talks-between-spacex-tesla-fell-apart/053DD73A-E7BB-427E-9211-DBA6F40DBAC7",
+  "link": "https://www.wsj.com/podcasts/whats-news/why-the-merger-talks-between-spacex-tesla-fell-apart/053DD73A-E7BB-427E-9211-DBA6F40DBAC7",
+  "bytes": 8033326,
+  "duration": "00:10:39",
+  "guid": "kaylee-2026-12-07-wn-pm-d36af24e",
+  "pubDate": "Tue, 08 Dec 2026 12:08:08 +1000",
+  "pubDate_iso": "2026-12-08T12:08:08.139777+10:00"
  }
 ]
