@@ -82,5 +82,19 @@
   "guid": "kaylee-2026-12-09-wn-am-34a6ddda",
   "pubDate": "Wed, 09 Dec 2026 00:44:45 +1000",
   "pubDate_iso": "2026-12-09T00:44:45.677691+10:00"
+ },
+ {
+  "id": "2026-12-09-brief",
+  "type": "brief",
+  "date": "2026-12-09",
+  "file": "2026-12-09-brief.mp3",
+  "title": "美股晨间新闻｜12月9日｜AI撬动加密世界的锁",
+  "desc": "AI在密码学上的突破震动比特币与科技监管；Nvidia的Megaspeed风波牵出中国情报机构；美国对Iran经济战与中东石油流向。",
+  "link": null,
+  "bytes": 17966006,
+  "duration": "00:24:26",
+  "guid": "kaylee-2026-12-09-brief-93ef2818",
+  "pubDate": "Wed, 09 Dec 2026 07:13:17 +1000",
+  "pubDate_iso": "2026-12-09T07:13:17.645119+10:00"
  }
 ]
