@@ -110,5 +110,19 @@
   "guid": "kaylee-2026-12-10-wn-am-7f9a7e1a",
   "pubDate": "Fri, 11 Dec 2026 00:47:36 +1000",
   "pubDate_iso": "2026-12-11T00:47:36.471060+10:00"
+ },
+ {
+  "id": "2026-12-11-brief",
+  "type": "brief",
+  "date": "2026-12-11",
+  "file": "2026-12-11-brief.mp3",
+  "title": "美股晨间新闻｜12月11日｜Nvidia危机再升级，Israel换总理",
+  "desc": "Huang回归行情全部吐回、中美芯片对抗升级，Eisenkot取代Netanyahu，还有AI融资隐忧和一天之内的连环黑客事件。",
+  "link": null,
+  "bytes": 14646830,
+  "duration": "00:19:50",
+  "guid": "kaylee-2026-12-11-brief-ff503447",
+  "pubDate": "Fri, 11 Dec 2026 07:13:05 +1000",
+  "pubDate_iso": "2026-12-11T07:13:05.454589+10:00"
  }
 ]
