@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-07-wn-am",
-  "type": "wn-am",
-  "date": "2026-12-07",
-  "file": "2026-12-07-wn-am.mp3",
-  "title": "What's News 中文版｜早间版 12月7日｜Netanyahu 走到尽头了吗？",
-  "desc": "以色列反对派同意组建政府，驻 Tel Aviv 记者 Anat Peled 带来最新进展。另外，Chuck Schumer 计划在2028年卸任，为他空出的参议院席位拉开竞选序幕。美国股市延长交易时段开始；在 AI 公司于周末试图缓解加密担忧之后，Bitcoin 正在上涨。\n原节目：WSJ What's News「The End of the Road for Netanyahu?」（美东12月7日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/the-end-of-the-road-for-netanyahu/ECE165EE-2AC3-4E32-8234-C5313624E2FC",
-  "link": "https://www.wsj.com/podcasts/whats-news/the-end-of-the-road-for-netanyahu/ECE165EE-2AC3-4E32-8234-C5313624E2FC",
-  "bytes": 9881262,
-  "duration": "00:13:13",
-  "guid": "kaylee-2026-12-07-wn-am-2989e203",
-  "pubDate": "Tue, 08 Dec 2026 00:47:25 +1000",
-  "pubDate_iso": "2026-12-08T00:47:25.430583+10:00"
- },
- {
   "id": "2026-12-08-brief",
   "type": "brief",
   "date": "2026-12-08",
@@ -110,5 +96,19 @@
   "guid": "kaylee-2026-12-09-wn-pm-6fd3cbe6",
   "pubDate": "Thu, 10 Dec 2026 12:02:43 +1000",
   "pubDate_iso": "2026-12-10T12:02:43.165750+10:00"
+ },
+ {
+  "id": "2026-12-10-wn-am",
+  "type": "wn-am",
+  "date": "2026-12-10",
+  "file": "2026-12-10-wn-am.mp3",
+  "title": "What's News 中文版｜早间版 12月10日｜Nvidia 的披露日",
+  "desc": "Nvidia 推迟提交的季度报告披露了一系列法律问题，引发对其公司治理的质疑。Dow Jones 的 Angela Mancini 对此发表看法，并谈到围绕 Nvidia 为其他 AI 公司提供融资的担忧。另外，Trump 政府在应对创纪录的牛肉价格之际，调查两家巴西肉类加工商。NYC 则把矛头指向 Amazon 的配送业务。\n原节目：WSJ What's News「Nvidia’s Disclosure Day」（美东12月10日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/nvidias-disclosure-day/8FD65D15-054A-4A88-BE10-21069F360594",
+  "link": "https://www.wsj.com/podcasts/whats-news/nvidias-disclosure-day/8FD65D15-054A-4A88-BE10-21069F360594",
+  "bytes": 10757388,
+  "duration": "00:14:26",
+  "guid": "kaylee-2026-12-10-wn-am-7f9a7e1a",
+  "pubDate": "Fri, 11 Dec 2026 00:47:36 +1000",
+  "pubDate_iso": "2026-12-11T00:47:36.471060+10:00"
  }
 ]
