@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-08-brief",
-  "type": "brief",
-  "date": "2026-12-08",
-  "file": "2026-12-08-brief.mp3",
-  "title": "美股晨间新闻｜12月8日｜Musk的世纪合并谈崩了",
-  "desc": "Tesla与SpaceX终止合并谈判、AI圈连环戏，以及Bloomberg调查：新疆棉藏进美国药店棉签",
-  "link": null,
-  "bytes": 16418089,
-  "duration": "00:22:17",
-  "guid": "kaylee-2026-12-08-brief-18b58c7e",
-  "pubDate": "Tue, 08 Dec 2026 07:13:10 +1000",
-  "pubDate_iso": "2026-12-08T07:13:10.147109+10:00"
- },
- {
   "id": "2026-12-07-wn-pm",
   "type": "wn-pm",
   "date": "2026-12-07",
@@ -124,5 +110,19 @@
   "guid": "kaylee-2026-12-11-brief-ff503447",
   "pubDate": "Fri, 11 Dec 2026 07:13:05 +1000",
   "pubDate_iso": "2026-12-11T07:13:05.454589+10:00"
+ },
+ {
+  "id": "2026-12-10-wn-pm",
+  "type": "wn-pm",
+  "date": "2026-12-10",
+  "file": "2026-12-10-wn-pm.mp3",
+  "title": "What's News 中文版｜晚间版 12月10日｜股指因担心美联储可能打垮市场涨势而下跌3%",
+  "desc": "汽油价格下降帮助上月通胀略有回落。但正如经济记者 Matt Grossman 所讨论的，投资者仍普遍预期美联储会加大对抗通胀的力度。这导致股票下跌，Dow 下跌超过1,500点。另外，以色列议员罢免 Benjamin Netanyahu，结束了他作为该国任职时间最长总理的任期。记者 Anat Peled 从 Knesset 内部讲述新领导人 Gadi Eisenkot 打算如何治理一个孤立的以色列。还有，Jensen Huang 向众议院一个委员会说明，在 Alice Huang 丑闻之后，Nvidia 如何改变其海外芯片业务模式。\n原节目：WSJ What's News「Indexes Slide 3% on Worries That Fed Could Tank Market Rally」（美东12月10日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/indexes-slide-3-on-worries-that-fed-could-tank-market-rally/D5417C22-ED4E-4999-8EAD-6E99AA831350",
+  "link": "https://www.wsj.com/podcasts/whats-news/indexes-slide-3-on-worries-that-fed-could-tank-market-rally/D5417C22-ED4E-4999-8EAD-6E99AA831350",
+  "bytes": 9678205,
+  "duration": "00:12:56",
+  "guid": "kaylee-2026-12-10-wn-pm-ebe092bb",
+  "pubDate": "Fri, 11 Dec 2026 12:05:38 +1000",
+  "pubDate_iso": "2026-12-11T12:05:38.805673+10:00"
  }
 ]
