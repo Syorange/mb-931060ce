@@ -1,33 +1,5 @@
 [
  {
-  "id": "2026-12-09-wn-am",
-  "type": "wn-am",
-  "date": "2026-12-09",
-  "file": "2026-12-09-wn-am.mp3",
-  "title": "What's News 中文版｜早间版 12月9日｜今天是美联储决议日，别抱太大期待",
-  "desc": "今天是美联储决议日，投资者准备仔细研究央行的脚注，而不是新闻发布会，以寻找未来加息路径的线索。另外，最高法院开始审理 Trump 政府“第三国”遣返的合宪性问题。经济新闻编辑 Paul Hannon 解读 OECD 一份新报告，该报告显示，今年海外对从数据中心到电动车工厂等一系列战略行业的投资下降了近25%。\n原节目：WSJ What's News「It’s Fed Day. Don’t Hold Your Breath」（美东12月9日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/its-fed-day-dont-hold-your-breath/05BC4E51-0C22-448E-BDF4-454057406677",
-  "link": "https://www.wsj.com/podcasts/whats-news/its-fed-day-dont-hold-your-breath/05BC4E51-0C22-448E-BDF4-454057406677",
-  "bytes": 9848349,
-  "duration": "00:13:10",
-  "guid": "kaylee-2026-12-09-wn-am-34a6ddda",
-  "pubDate": "Wed, 09 Dec 2026 00:44:45 +1000",
-  "pubDate_iso": "2026-12-09T00:44:45.677691+10:00"
- },
- {
-  "id": "2026-12-09-brief",
-  "type": "brief",
-  "date": "2026-12-09",
-  "file": "2026-12-09-brief.mp3",
-  "title": "美股晨间新闻｜12月9日｜AI撬动加密世界的锁",
-  "desc": "AI在密码学上的突破震动比特币与科技监管；Nvidia的Megaspeed风波牵出中国情报机构；美国对Iran经济战与中东石油流向。",
-  "link": null,
-  "bytes": 17966006,
-  "duration": "00:24:26",
-  "guid": "kaylee-2026-12-09-brief-93ef2818",
-  "pubDate": "Wed, 09 Dec 2026 07:13:17 +1000",
-  "pubDate_iso": "2026-12-09T07:13:17.645119+10:00"
- },
- {
   "id": "2026-12-08-wn-pm",
   "type": "wn-pm",
   "date": "2026-12-08",
@@ -124,5 +96,19 @@
   "guid": "kaylee-2026-12-11-wn-am-8c783e6c",
   "pubDate": "Sat, 12 Dec 2026 00:41:06 +1000",
   "pubDate_iso": "2026-12-12T00:41:06.234016+10:00"
+ },
+ {
+  "id": "2026-12-11-wn-pm",
+  "type": "wn-pm",
+  "date": "2026-12-11",
+  "file": "2026-12-11-wn-pm.mp3",
+  "title": "What's News 中文版｜晚间版 12月11日｜New York 正在对抗 Amazon，其他城市也想这样做",
+  "desc": "《华尔街日报》记者 Isabella Simonetti 讲述其他城市的进步派领导人如何希望效仿 New York City 一项限制 Amazon 配送业务的规定，以及这对 Amazon 为何是坏消息。另外，总统 Trump 因与 Israel 关系正常化问题，正在搁置一项与 Saudi Arabia 的数十亿美元核能协议。议员们对国防部长 Pete Hegseth 感到失望，记者 Reese Gorman 说，这可能让五角大楼失去其1.5万亿美元的预算。\n原节目：WSJ What's News「New York Is Confronting Amazon. Other Cities Want to Do It Too.」（美东12月11日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/new-york-is-confronting-amazon-other-cities-want-to-do-it-too/BFB4D7EE-0DC4-499A-B9BE-64C0DF2BA46F",
+  "link": "https://www.wsj.com/podcasts/whats-news/new-york-is-confronting-amazon-other-cities-want-to-do-it-too/BFB4D7EE-0DC4-499A-B9BE-64C0DF2BA46F",
+  "bytes": 9850728,
+  "duration": "00:13:10",
+  "guid": "kaylee-2026-12-11-wn-pm-5b24578f",
+  "pubDate": "Sat, 12 Dec 2026 12:05:29 +1000",
+  "pubDate_iso": "2026-12-12T12:05:29.805953+10:00"
  }
 ]
