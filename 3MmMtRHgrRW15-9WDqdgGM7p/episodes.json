@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-08-wn-pm",
-  "type": "wn-pm",
-  "date": "2026-12-08",
-  "file": "2026-12-08-wn-pm.mp3",
-  "title": "What's News 中文版｜晚间版 12月8日｜推动股市剧烈波动的高风险押注",
-  "desc": "你没有想象错：11月对股市来说是相当疯狂的一个月，而且不只是因为中期选举和 Nvidia 丑闻这类推动市场的事件。市场记者 Jack Pitcher 解析了如今让市场更加波动的力量。另外，美国指控一名中国科技高管帮助 Megaspeed 将 Nvidia 芯片走私进入 China。纽约州民主党众议员 Alexandria Ocasio-Cortez 表示，她计划在2028年竞选参议员。国会记者 Siobhan Hughes 解释这对2028年总统竞选格局意味着什么。\n原节目：WSJ What's News「The Risky Bets Driving the Stock Market’s Huge Swings」（美东12月8日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/the-risky-bets-driving-the-stock-markets-huge-swings/2ECACF1A-F724-4D60-8FAF-6B4E98390FE3",
-  "link": "https://www.wsj.com/podcasts/whats-news/the-risky-bets-driving-the-stock-markets-huge-swings/2ECACF1A-F724-4D60-8FAF-6B4E98390FE3",
-  "bytes": 9619443,
-  "duration": "00:12:51",
-  "guid": "kaylee-2026-12-08-wn-pm-fe72d986",
-  "pubDate": "Wed, 09 Dec 2026 12:05:57 +1000",
-  "pubDate_iso": "2026-12-09T12:05:57.761518+10:00"
- },
- {
   "id": "2026-12-10-brief",
   "type": "brief",
   "date": "2026-12-10",
@@ -110,5 +96,19 @@
   "guid": "kaylee-2026-12-11-wn-pm-5b24578f",
   "pubDate": "Sat, 12 Dec 2026 12:05:29 +1000",
   "pubDate_iso": "2026-12-12T12:05:29.805953+10:00"
+ },
+ {
+  "id": "2026-12-12-wn-sat",
+  "type": "wn-sat",
+  "date": "2026-12-12",
+  "file": "2026-12-12-wn-sat.mp3",
+  "title": "What's News 中文版｜周六市场版 12月12日｜Nvidia 的低迷，Musk 失败的超级合并，Amazon 对阵 Mamdani",
+  "desc": "Nvidia 的困境对 AI 建设意味着什么？Tesla 与 SpaceX 的合并为何破裂？另外，New York 与 Amazon 的较量会蔓延到其他城市吗？主持人 Imani Moise 盘点本周最大的股价波动，以及推动这些波动的新闻。\n原节目：WSJ What's News「What’s News in Markets: Nvidia’s Rut, Musk’s Failed Mega Merger, Amazon vs. Mamdani」（美东12月12日 sat）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/whats-news-in-markets-nvidias-rut-musks-failed-mega-merger-amazon-vs-mamdani/2BC009C4-400D-4D23-82BD-85AD587687DE",
+  "link": "https://www.wsj.com/podcasts/whats-news/whats-news-in-markets-nvidias-rut-musks-failed-mega-merger-amazon-vs-mamdani/2BC009C4-400D-4D23-82BD-85AD587687DE",
+  "bytes": 3920977,
+  "duration": "00:04:57",
+  "guid": "kaylee-2026-12-12-wn-sat-be1b08e3",
+  "pubDate": "Sun, 13 Dec 2026 00:36:54 +1000",
+  "pubDate_iso": "2026-12-13T00:36:54.658587+10:00"
  }
 ]
