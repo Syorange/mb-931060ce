@@ -68,5 +68,19 @@
   "guid": "kaylee-2026-12-14-wn-am-4404b526",
   "pubDate": "Tue, 15 Dec 2026 00:46:23 +1000",
   "pubDate_iso": "2026-12-15T00:46:23.264232+10:00"
+ },
+ {
+  "id": "2026-12-15-brief",
+  "type": "brief",
+  "date": "2026-12-15",
+  "file": "2026-12-15-brief.mp3",
+  "title": "美股晨间新闻｜12月15日｜Anthropic解禁日撞上OpenAI新模型",
+  "desc": "Anthropic首次大规模解禁、Trump想把美油卖给中国炼、白宫听证试图罢免Fed理事Lisa Cook，以及加密黑客创纪录的一年。",
+  "link": null,
+  "bytes": 20573260,
+  "duration": "00:28:03",
+  "guid": "kaylee-2026-12-15-brief-e80fcd79",
+  "pubDate": "Tue, 15 Dec 2026 07:14:42 +1000",
+  "pubDate_iso": "2026-12-15T07:14:42.175623+10:00"
  }
 ]
