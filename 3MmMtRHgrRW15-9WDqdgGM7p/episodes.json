@@ -82,5 +82,19 @@
   "guid": "kaylee-2026-12-15-wn-am-74c1b9d8",
   "pubDate": "Wed, 16 Dec 2026 00:47:48 +1000",
   "pubDate_iso": "2026-12-16T00:47:48.681687+10:00"
+ },
+ {
+  "id": "2026-12-16-brief",
+  "type": "brief",
+  "date": "2026-12-16",
+  "file": "2026-12-16-brief.mp3",
+  "title": "美股晨间新闻｜12月16日｜Nvidia替客户垫钱，AI烧钱进入新阶段",
+  "desc": "Nvidia给Amazon近一年账期，芯片走私案牵出Alibaba合伙人，Musk要让Starlink抢手机生意",
+  "link": null,
+  "bytes": 18521092,
+  "duration": "00:25:12",
+  "guid": "kaylee-2026-12-16-brief-cfca894d",
+  "pubDate": "Wed, 16 Dec 2026 07:14:40 +1000",
+  "pubDate_iso": "2026-12-16T07:14:40.426597+10:00"
  }
 ]
