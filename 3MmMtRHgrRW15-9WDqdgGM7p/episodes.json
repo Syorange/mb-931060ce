@@ -82,5 +82,19 @@
   "guid": "kaylee-2026-12-15-brief-e80fcd79",
   "pubDate": "Tue, 15 Dec 2026 07:14:42 +1000",
   "pubDate_iso": "2026-12-15T07:14:42.175623+10:00"
+ },
+ {
+  "id": "2026-12-14-wn-pm",
+  "type": "wn-pm",
+  "date": "2026-12-14",
+  "file": "2026-12-14-wn-pm.mp3",
+  "title": "What's News 中文版｜晚间版 12月14日｜Iran 扩大其对西方的战争",
+  "desc": "在9月对英国一座空军基地的一次失败袭击之后，Iran 冲突进入新阶段，针对世界各地的美国资产和盟友发动袭击。《华尔街日报》高级视频和安全记者 Shelby Holliday 讲述这一事件给美国带来了什么变化。另外，G20 会议第一天出现了俄罗斯总统 Vladimir Putin 的讲话。Google 推出改造后的个人 AI 助手，与 Meta 和 OpenAI 的同类产品竞争。\n原节目：WSJ What's News「Iran Widens Its War Against the West」（美东12月14日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/iran-widens-its-war-against-the-west/C1E5812F-F34E-44AC-B5D2-DFBB516513C7",
+  "link": "https://www.wsj.com/podcasts/whats-news/iran-widens-its-war-against-the-west/C1E5812F-F34E-44AC-B5D2-DFBB516513C7",
+  "bytes": 7850876,
+  "duration": "00:10:24",
+  "guid": "kaylee-2026-12-14-wn-pm-1f6c21a7",
+  "pubDate": "Tue, 15 Dec 2026 12:04:16 +1000",
+  "pubDate_iso": "2026-12-15T12:04:16.739167+10:00"
  }
 ]
