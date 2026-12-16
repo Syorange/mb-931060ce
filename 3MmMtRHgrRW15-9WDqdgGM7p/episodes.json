@@ -110,5 +110,19 @@
   "guid": "kaylee-2026-12-16-wn-am-4d2c5541",
   "pubDate": "Thu, 17 Dec 2026 00:39:09 +1000",
   "pubDate_iso": "2026-12-17T00:39:09.109417+10:00"
+ },
+ {
+  "id": "2026-12-17-brief",
+  "type": "brief",
+  "date": "2026-12-17",
+  "file": "2026-12-17-brief.mp3",
+  "title": "美股晨间新闻｜12月17日｜Anthropic借债买芯片，中东遇袭油照流",
+  "desc": "Anthropic找华尔街借钱买Nvidia芯片；Nvidia芯片如何流入中国；中东油轮遇袭与美国页岩油深钻；Bessent喊话Fed、澳洲黑客风波。",
+  "link": null,
+  "bytes": 15274107,
+  "duration": "00:20:42",
+  "guid": "kaylee-2026-12-17-brief-c90c5d5c",
+  "pubDate": "Thu, 17 Dec 2026 07:10:38 +1000",
+  "pubDate_iso": "2026-12-17T07:10:38.983888+10:00"
  }
 ]
