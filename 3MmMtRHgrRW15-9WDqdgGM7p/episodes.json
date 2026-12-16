@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-13-wn-sun",
-  "type": "wn-sun",
-  "date": "2026-12-13",
-  "file": "2026-12-13-wn-sun.mp3",
-  "title": "What's News 中文版｜周日特别版 12月13日｜迷幻药物即将迎来一个新时代",
-  "desc": "FDA 正在考虑批准一种针对难治性抑郁症的新药，它与目前市场上的任何药物都不同。来自 Compass Pathways 的 COMP360 基于裸盖菇素，也就是迷幻蘑菇。批准最早可能在本月到来，使其成为市场上第一种源自裸盖菇素的药物，而整个行业都希望它不会是最后一个。但问题仍然存在，包括这种治疗将如何给药。What's News 主持人 Alex Ossola 与生物技术记者 Xavier Martinez 和高级视频记者 Roberto Ferdman 讨论这些障碍，以及未来几个月迷幻药物医学的前景。\n原节目：WSJ What's News「A New Era Is Coming for Psychedelic Drugs」（美东12月13日 sun）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/a-new-era-is-coming-for-psychedelic-drugs/8721E70D-B882-443A-B667-C4631EAFAFF2",
-  "link": "https://www.wsj.com/podcasts/whats-news/a-new-era-is-coming-for-psychedelic-drugs/8721E70D-B882-443A-B667-C4631EAFAFF2",
-  "bytes": 10336480,
-  "duration": "00:13:51",
-  "guid": "kaylee-2026-12-13-wn-sun-f15851e1",
-  "pubDate": "Mon, 14 Dec 2026 00:37:53 +1000",
-  "pubDate_iso": "2026-12-14T00:37:53.968359+10:00"
- },
- {
   "id": "2026-12-14-brief",
   "type": "brief",
   "date": "2026-12-14",
@@ -110,5 +96,19 @@
   "guid": "kaylee-2026-12-15-wn-pm-164f28b6",
   "pubDate": "Wed, 16 Dec 2026 12:03:49 +1000",
   "pubDate_iso": "2026-12-16T12:03:49.512845+10:00"
+ },
+ {
+  "id": "2026-12-16-wn-am",
+  "type": "wn-am",
+  "date": "2026-12-16",
+  "file": "2026-12-16-wn-am.mp3",
+  "title": "What's News 中文版｜早间版 12月16日｜New York 向 Nvidia 发难",
+  "desc": "New York 总检察长 Letitia James 对 Nvidia 展开州级调查，继 California 之后，成为第二起由州主导的调查。G20 峰会上围绕俄罗斯入侵乌克兰的紧张关系不断浮现。另外，欧洲批准 Tesla 的脱手驾驶软件，汽车记者 Stephen Wilmot 分析这对 Tesla 把自己呈现为科技公司为何至关重要。McDonald's 要求加盟商投入巨资升级餐厅，引发摩擦。\n原节目：WSJ What's News「New York Takes On Nvidia」（美东12月16日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/new-york-takes-on-nvidia/CA71ED92-996E-443D-ACF9-6343041FFF5F",
+  "link": "https://www.wsj.com/podcasts/whats-news/new-york-takes-on-nvidia/CA71ED92-996E-443D-ACF9-6343041FFF5F",
+  "bytes": 10199886,
+  "duration": "00:13:39",
+  "guid": "kaylee-2026-12-16-wn-am-4d2c5541",
+  "pubDate": "Thu, 17 Dec 2026 00:39:09 +1000",
+  "pubDate_iso": "2026-12-17T00:39:09.109417+10:00"
  }
 ]
