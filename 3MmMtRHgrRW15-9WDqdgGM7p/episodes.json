@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-14-brief",
-  "type": "brief",
-  "date": "2026-12-14",
-  "file": "2026-12-14-brief.mp3",
-  "title": "美股晨间新闻｜12月14日｜OpenAI收入失速，Anthropic挤进Nasdaq 100",
-  "desc": "OpenAI被曝收入目标落空、Anthropic进入Nasdaq 100；北京警惕AI泡沫；AI数据中心与工厂抢电；Hormuz油轮遇袭、PepsiCo或换帅。",
-  "link": null,
-  "bytes": 16062673,
-  "duration": "00:21:48",
-  "guid": "kaylee-2026-12-14-brief-80f66718",
-  "pubDate": "Mon, 14 Dec 2026 07:16:31 +1000",
-  "pubDate_iso": "2026-12-14T07:16:31.856564+10:00"
- },
- {
   "id": "2026-12-14-wn-am",
   "type": "wn-am",
   "date": "2026-12-14",
@@ -124,5 +110,19 @@
   "guid": "kaylee-2026-12-17-brief-c90c5d5c",
   "pubDate": "Thu, 17 Dec 2026 07:10:38 +1000",
   "pubDate_iso": "2026-12-17T07:10:38.983888+10:00"
+ },
+ {
+  "id": "2026-12-16-wn-pm",
+  "type": "wn-pm",
+  "date": "2026-12-16",
+  "file": "2026-12-16-wn-pm.mp3",
+  "title": "What's News 中文版｜晚间版 12月16日｜Google 同意让学校限制儿童使用 AI",
+  "desc": "作为与 FTC 达成的和解的一部分，Google 同意让学校和家长选择不带 AI 功能的搜索。记者 Peter Loftus 介绍美国放射科医生短缺及其对患者等待扫描结果的影响。另外，图表记者 Carl Churchill 解释，New Orleans 等城市的奇特读音源自历史和语言的怪癖。\n原节目：WSJ What's News「Google Agrees to Let Schools Crack Down on AI for Kids」（美东12月16日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/google-agrees-to-let-schools-crack-down-on-ai-for-kids/766BED04-B682-4825-9084-C4FA16ED722C",
+  "link": "https://www.wsj.com/podcasts/whats-news/google-agrees-to-let-schools-crack-down-on-ai-for-kids/766BED04-B682-4825-9084-C4FA16ED722C",
+  "bytes": 10287953,
+  "duration": "00:13:47",
+  "guid": "kaylee-2026-12-16-wn-pm-d6f2d16d",
+  "pubDate": "Thu, 17 Dec 2026 11:59:48 +1000",
+  "pubDate_iso": "2026-12-17T11:59:48.408056+10:00"
  }
 ]
