@@ -110,5 +110,19 @@
   "guid": "kaylee-2026-12-18-wn-pm-b6866ec8",
   "pubDate": "Sat, 19 Dec 2026 20:17:28 +1000",
   "pubDate_iso": "2026-12-19T20:17:28.234235+10:00"
+ },
+ {
+  "id": "2026-12-19-wn-sat",
+  "type": "wn-sat",
+  "date": "2026-12-19",
+  "file": "2026-12-19-wn-sat.mp3",
+  "title": "What's News 中文版｜周六市场版 12月19日｜2026假日季真正值得看的电影",
+  "desc": "在颁奖季热门作品和Dunesday的疯狂之间，你的假日观影清单正在迅速排满。主持人Melony Roy与《华尔街日报》电影与文化记者Esther Zuckerman和副编辑Brian P. Kelly一起拨开噪音，解析这个季节真正值得你花时间看的电影。\n原节目：WSJ What's News「The Movies Actually Worth Your Time This 2026 Holiday Season」（美东12月19日 sat）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/the-movies-actually-worth-your-time-this-2026-holiday-season/D6BA4979-5071-414D-A0A5-19850C61813E",
+  "link": "https://www.wsj.com/podcasts/whats-news/the-movies-actually-worth-your-time-this-2026-holiday-season/D6BA4979-5071-414D-A0A5-19850C61813E",
+  "bytes": 13489745,
+  "duration": "00:18:13",
+  "guid": "kaylee-2026-12-19-wn-sat-61058c69",
+  "pubDate": "Sat, 19 Dec 2026 22:50:14 +1000",
+  "pubDate_iso": "2026-12-19T22:50:14.228213+10:00"
  }
 ]
