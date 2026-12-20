@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-17-wn-am",
-  "type": "wn-am",
-  "date": "2026-12-17",
-  "file": "2026-12-17-wn-am.mp3",
-  "title": "What's News 中文版｜早间版 12月17日｜Trump 否决最新 Epstein 文件法案",
-  "desc": "总统 Trump 否决了一项两党支持、旨在让更多 Jeffrey Epstein 文件曝光的法案，两党随即呼吁推翻否决。参议员准备就先进 Nvidia 芯片如何流入中国质询商务部长 Lutnick。另外，新数据显示 AI 正在推动招聘冻结，而 Volkswagen 要求延长工时引发德国工人反对。\n原节目：WSJ What's News「Trump Vetoes Latest Epstein Files Bill」（美东12月17日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/trump-vetoes-latest-epstein-files-bill/5D27F1AC-6B5E-48C2-8FEC-E14085869A58",
-  "link": "https://www.wsj.com/podcasts/whats-news/trump-vetoes-latest-epstein-files-bill/5D27F1AC-6B5E-48C2-8FEC-E14085869A58",
-  "bytes": 11083714,
-  "duration": "00:14:53",
-  "guid": "kaylee-2026-12-17-wn-am-dcde45e6",
-  "pubDate": "Fri, 18 Dec 2026 00:39:04 +1000",
-  "pubDate_iso": "2026-12-18T00:39:04.484009+10:00"
- },
- {
   "id": "2026-12-18-brief",
   "type": "brief",
   "date": "2026-12-18",
@@ -96,5 +82,19 @@
   "guid": "kaylee-2026-12-20-wn-sun-2e6abfcd",
   "pubDate": "Sun, 20 Dec 2026 22:48:17 +1000",
   "pubDate_iso": "2026-12-20T22:48:17.810735+10:00"
+ },
+ {
+  "id": "2026-12-21-brief",
+  "type": "brief",
+  "date": "2026-12-21",
+  "file": "2026-12-21-brief.mp3",
+  "title": "美股晨间新闻｜12月21日｜Anthropic冲进Nasdaq-100，AI账单让Fed头疼",
+  "desc": "Anthropic市值站上两万亿美元并进入Nasdaq-100，Micron创纪录却下跌，AI投资开始推高通胀。",
+  "link": null,
+  "bytes": 15927070,
+  "duration": "00:21:36",
+  "guid": "kaylee-2026-12-21-brief-d8fdb19c",
+  "pubDate": "Mon, 21 Dec 2026 06:40:41 +1000",
+  "pubDate_iso": "2026-12-21T06:40:41.583611+10:00"
  }
 ]
