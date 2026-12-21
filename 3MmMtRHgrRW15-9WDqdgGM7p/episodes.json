@@ -1,33 +1,5 @@
 [
  {
-  "id": "2026-12-18-brief",
-  "type": "brief",
-  "date": "2026-12-18",
-  "file": "2026-12-18-brief.mp3",
-  "title": "美股晨间新闻｜12月18日｜Nvidia想当“芯片房东”，China被曝与Houthis做红海交易",
-  "desc": "Nvidia的出租分成新模式与丑闻新进展、China与Houthis的红海秘密交换、东南亚AI硬件出口潮，以及Musk给美国孩子送SpaceX股票。",
-  "link": null,
-  "bytes": 16003362,
-  "duration": "00:21:43",
-  "guid": "kaylee-2026-12-18-brief-7d0479c2",
-  "pubDate": "Fri, 18 Dec 2026 07:14:56 +1000",
-  "pubDate_iso": "2026-12-18T07:14:56.290625+10:00"
- },
- {
-  "id": "2026-12-17-wn-pm",
-  "type": "wn-pm",
-  "date": "2026-12-17",
-  "file": "2026-12-17-wn-pm.mp3",
-  "title": "What's News 中文版｜晚间版 12月17日｜Lutnick 把 AI 芯片走私失职归咎于所有其他人",
-  "desc": "在参议院银行委员会一场三小时的听证会上，商务部长 Howard Lutnick 为自己辩护，并把中国获得先进 Nvidia 芯片的责任推给其他官员。国会两院投票推翻总统 Trump 对 Epstein 文件法案的否决。另外，科技股大涨，美国人口增长放缓至一个多世纪以来最慢，英国首相 Burnham 提出废除 House of Lords。\n原节目：WSJ What's News「Lutnick Blames Everyone Else for AI Chip Smuggling Lapses」（美东12月17日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/lutnick-blames-everyone-else-for-ai-chip-smuggling-lapses/C247A19F-4333-480E-8632-AE62BFAEA016",
-  "link": "https://www.wsj.com/podcasts/whats-news/lutnick-blames-everyone-else-for-ai-chip-smuggling-lapses/C247A19F-4333-480E-8632-AE62BFAEA016",
-  "bytes": 8305846,
-  "duration": "00:11:02",
-  "guid": "kaylee-2026-12-17-wn-pm-9da9aa2d",
-  "pubDate": "Fri, 18 Dec 2026 12:00:43 +1000",
-  "pubDate_iso": "2026-12-18T12:00:43.623880+10:00"
- },
- {
   "id": "2026-12-18-wn-am",
   "type": "wn-am",
   "date": "2026-12-18",
@@ -96,5 +68,19 @@
   "guid": "kaylee-2026-12-21-brief-d8fdb19c",
   "pubDate": "Mon, 21 Dec 2026 06:40:41 +1000",
   "pubDate_iso": "2026-12-21T06:40:41.583611+10:00"
+ },
+ {
+  "id": "2026-12-21-wn-am",
+  "type": "wn-am",
+  "date": "2026-12-21",
+  "file": "2026-12-21-wn-am.mp3",
+  "title": "What's News 中文版｜早间版 12月21日｜国会中断65年国防法案连续通过纪录",
+  "desc": "12月21日早间版。参议院在假期休会前通过了具有里程碑意义的大学体育立法，但未能通过国防拨款法案，《华尔街日报》国家安全记者Marcus Weisgerber说，对Democrats来说最大的症结是Iran战争。另外，年轻的MAGA选民开始反对JD Vance，而RFK则表明支持这位副总统。Four Seasons歌手Frankie Valli去世，享年92岁。Daniel Bach主持。本集为中文逐句翻译与AI配音，非WSJ官方出品。",
+  "link": "https://www.wsj.com/podcasts/whats-news/congress-breaks-65-year-defense-bill-streak/7642285A-BF1B-4941-B576-311AB9CA1D05",
+  "bytes": 10015729,
+  "duration": "00:13:24",
+  "guid": "kaylee-2026-12-21-wn-am-7c713b02",
+  "pubDate": "Mon, 21 Dec 2026 22:54:05 +1000",
+  "pubDate_iso": "2026-12-21T22:54:05.018751+10:00"
  }
 ]
