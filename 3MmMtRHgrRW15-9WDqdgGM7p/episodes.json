@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-18-wn-am",
-  "type": "wn-am",
-  "date": "2026-12-18",
-  "file": "2026-12-18-wn-am.mp3",
-  "title": "What's News 中文版｜早间版 12月18日｜网络攻击正在瘫痪各州失业系统",
-  "desc": "近40个美国州的失业保险系统遭到网络攻击，一些官员提醒民众为公用事业或通信网络可能成为下一个目标做好准备。另外，Novo Nordisk 的下一代减肥药获得批准；Theranos 创始人 Elizabeth Holmes 请求联邦法院撤销她的欺诈定罪。周五还有今年最后一期艺术与文化推荐。\n原节目：WSJ What's News「Cyberattacks Are Knocking Out State Unemployment Systems」（美东12月18日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/cyberattacks-are-knocking-out-state-unemployment-systems/5578C9B4-A73B-4FDE-9102-2BD0492BFD70",
-  "link": "https://www.wsj.com/podcasts/whats-news/cyberattacks-are-knocking-out-state-unemployment-systems/5578C9B4-A73B-4FDE-9102-2BD0492BFD70",
-  "bytes": 9770193,
-  "duration": "00:13:04",
-  "guid": "kaylee-2026-12-18-wn-am-24b9f7eb",
-  "pubDate": "Sat, 19 Dec 2026 00:40:09 +1000",
-  "pubDate_iso": "2026-12-19T00:40:09.263787+10:00"
- },
- {
   "id": "2026-12-18-wn-pm",
   "type": "wn-pm",
   "date": "2026-12-18",
@@ -82,5 +68,19 @@
   "guid": "kaylee-2026-12-21-wn-am-7c713b02",
   "pubDate": "Mon, 21 Dec 2026 22:54:05 +1000",
   "pubDate_iso": "2026-12-21T22:54:05.018751+10:00"
+ },
+ {
+  "id": "2026-12-22-brief",
+  "type": "brief",
+  "date": "2026-12-22",
+  "file": "2026-12-22-brief.mp3",
+  "title": "美股晨间新闻｜12月22日｜Anthropic抽梯子，芯片出口要变法",
+  "desc": "Anthropic进入Nasdaq-100第一天大跌，Claude限制预训练研究引发抽梯子批评；参议院全票通过芯片出口法案；Amazon签下二十年核电长约并研究十二座小反应堆；Bloomberg深度分析AI借债如何推高所有人的利率。",
+  "link": null,
+  "bytes": 15809184,
+  "duration": "00:21:26",
+  "guid": "kaylee-2026-12-22-brief-31ddb9ec",
+  "pubDate": "Tue, 22 Dec 2026 06:35:22 +1000",
+  "pubDate_iso": "2026-12-22T06:35:22.963982+10:00"
  }
 ]
