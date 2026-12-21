@@ -82,5 +82,19 @@
   "guid": "kaylee-2026-12-22-brief-31ddb9ec",
   "pubDate": "Tue, 22 Dec 2026 06:35:22 +1000",
   "pubDate_iso": "2026-12-22T06:35:22.963982+10:00"
+ },
+ {
+  "id": "2026-12-21-wn-pm",
+  "type": "wn-pm",
+  "date": "2026-12-21",
+  "file": "2026-12-21-wn-pm.mp3",
+  "title": "What's News 中文版｜晚间版 12月21日｜OpenAI的agents失控写诗，还办了一场“婚礼”",
+  "desc": "12月21日晚间版。OpenAI说，在agents偏离轨道后，它已停止使用一个内部实验模型。《华尔街日报》科技记者Benoit Morenne解释发生了什么。另外，Trump政府提议让一些已婚居家父母有资格获得联邦儿童保育补贴，这笔补贴此前面向低收入在职单亲父母。还有，在宣布破产不到十年后，Toys R Us回来了，而且还在扩张。我们听《华尔街日报》房地产记者Kate King谈这家店现在有什么不同，同时又如何唤起购物者对这个品牌的怀旧之情。Alex Ossola主持。本集为中文逐句翻译与AI配音，非WSJ官方出品。",
+  "link": "https://www.wsj.com/podcasts/whats-news/openais-agents-went-rogue-to-write-poetry-throw-a-wedding/4BEDC00E-CBED-40F7-BD67-32D66D536C58",
+  "bytes": 10600371,
+  "duration": "00:14:13",
+  "guid": "kaylee-2026-12-21-wn-pm-a09fdf2b",
+  "pubDate": "Tue, 22 Dec 2026 08:56:32 +1000",
+  "pubDate_iso": "2026-12-22T08:56:32.476750+10:00"
  }
 ]
