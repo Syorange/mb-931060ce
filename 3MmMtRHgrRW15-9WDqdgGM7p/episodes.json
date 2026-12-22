@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-19-wn-sat",
-  "type": "wn-sat",
-  "date": "2026-12-19",
-  "file": "2026-12-19-wn-sat.mp3",
-  "title": "What's News 中文版｜周六市场版 12月19日｜2026假日季真正值得看的电影",
-  "desc": "在颁奖季热门作品和Dunesday的疯狂之间，你的假日观影清单正在迅速排满。主持人Melony Roy与《华尔街日报》电影与文化记者Esther Zuckerman和副编辑Brian P. Kelly一起拨开噪音，解析这个季节真正值得你花时间看的电影。\n原节目：WSJ What's News「The Movies Actually Worth Your Time This 2026 Holiday Season」（美东12月19日 sat）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/the-movies-actually-worth-your-time-this-2026-holiday-season/D6BA4979-5071-414D-A0A5-19850C61813E",
-  "link": "https://www.wsj.com/podcasts/whats-news/the-movies-actually-worth-your-time-this-2026-holiday-season/D6BA4979-5071-414D-A0A5-19850C61813E",
-  "bytes": 13489745,
-  "duration": "00:18:13",
-  "guid": "kaylee-2026-12-19-wn-sat-61058c69",
-  "pubDate": "Sat, 19 Dec 2026 22:50:14 +1000",
-  "pubDate_iso": "2026-12-19T22:50:14.228213+10:00"
- },
- {
   "id": "2026-12-20-wn-sun",
   "type": "wn-sun",
   "date": "2026-12-20",
@@ -96,5 +82,19 @@
   "guid": "kaylee-2026-12-22-wn-am-d17f4680",
   "pubDate": "Tue, 22 Dec 2026 22:48:33 +1000",
   "pubDate_iso": "2026-12-22T22:48:33.796214+10:00"
+ },
+ {
+  "id": "2026-12-23-brief",
+  "type": "brief",
+  "date": "2026-12-23",
+  "file": "2026-12-23-brief.mp3",
+  "title": "美股晨间新闻｜12月23日｜芯片法案全票过关，Nvidia又被降级",
+  "desc": "芯片出口法案全票过关，芯片股重挫，Nvidia被S&P降级，油价冲高，消费者信心骤降，Bloomberg深度讲AI安全成本。",
+  "link": null,
+  "bytes": 16161139,
+  "duration": "00:21:56",
+  "guid": "kaylee-2026-12-23-brief-db0f386a",
+  "pubDate": "Wed, 23 Dec 2026 06:38:17 +1000",
+  "pubDate_iso": "2026-12-23T06:38:17.526569+10:00"
  }
 ]
