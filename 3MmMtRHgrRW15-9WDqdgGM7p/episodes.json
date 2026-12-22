@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-18-wn-pm",
-  "type": "wn-pm",
-  "date": "2026-12-18",
-  "file": "2026-12-18-wn-pm.mp3",
-  "title": "What's News 中文版｜晚间版 12月18日｜Luigi Mangione被判35年监禁",
-  "desc": "Luigi Mangione因杀害医疗保险公司高管Brian Thompson被判35年监禁。另外，一个无党派政府机构上调了对美国经济的展望。《华尔街日报》税务政策记者Richard Rubin解释增长更强的原因，以及为什么预计未来几年会放缓。农业记者Patrick Thomas则介绍即将送到President Trump桌上的1.4万亿美元农业法案内容，以及法案中最具争议的部分。\n原节目：WSJ What's News「Luigi Mangione Sentenced to 35 Years in Prison」（美东12月18日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/luigi-mangione-sentenced-to-35-years-in-prison/2E7EDF06-E288-42F1-893A-DA1EEF88C70F",
-  "link": "https://www.wsj.com/podcasts/whats-news/luigi-mangione-sentenced-to-35-years-in-prison/2E7EDF06-E288-42F1-893A-DA1EEF88C70F",
-  "bytes": 9341434,
-  "duration": "00:12:28",
-  "guid": "kaylee-2026-12-18-wn-pm-b6866ec8",
-  "pubDate": "Sat, 19 Dec 2026 20:17:28 +1000",
-  "pubDate_iso": "2026-12-19T20:17:28.234235+10:00"
- },
- {
   "id": "2026-12-19-wn-sat",
   "type": "wn-sat",
   "date": "2026-12-19",
@@ -96,5 +82,19 @@
   "guid": "kaylee-2026-12-21-wn-pm-a09fdf2b",
   "pubDate": "Tue, 22 Dec 2026 08:56:32 +1000",
   "pubDate_iso": "2026-12-22T08:56:32.476750+10:00"
+ },
+ {
+  "id": "2026-12-22-wn-am",
+  "type": "wn-am",
+  "date": "2026-12-22",
+  "file": "2026-12-22-wn-am.mp3",
+  "title": "What's News 中文版｜早间版 12月22日｜什么让美国人成为企业家",
+  "desc": "Israel总理Gadi Eisenkot前往Mar-a-Lago，试图重置与Trump政府的关系，与此同时，前领导人Benjamin Netanyahu呼吁的抗议已演变成暴力。另外，数据中心热潮已经让美国最大的电网运营商不堪重负，该运营商警告说，最早明年夏天就可能出现轮流停电。经济记者Justin Lahart则解释，为什么国内有些地区比其他地区更善于培养企业家。Daniel Bach主持。\n原节目：WSJ What's News「What Turns Americans Into Entrepreneurs」（美东12月22日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/what-turns-americans-into-entrepreneurs/A97F25CA-9833-44C8-9037-06D63B23B1E6",
+  "link": "https://www.wsj.com/podcasts/whats-news/what-turns-americans-into-entrepreneurs/A97F25CA-9833-44C8-9037-06D63B23B1E6",
+  "bytes": 9927815,
+  "duration": "00:13:17",
+  "guid": "kaylee-2026-12-22-wn-am-d17f4680",
+  "pubDate": "Tue, 22 Dec 2026 22:48:33 +1000",
+  "pubDate_iso": "2026-12-22T22:48:33.796214+10:00"
  }
 ]
