@@ -110,5 +110,19 @@
   "guid": "kaylee-2026-12-23-wn-am-7146bd59",
   "pubDate": "Wed, 23 Dec 2026 22:47:43 +1000",
   "pubDate_iso": "2026-12-23T22:47:43.928628+10:00"
+ },
+ {
+  "id": "2026-12-24-brief",
+  "type": "brief",
+  "date": "2026-12-24",
+  "file": "2026-12-24-brief.mp3",
+  "title": "美股晨间新闻｜12月24日｜中国稀土反击芯片法案，SpaceX买下Nvidia三分之一",
+  "desc": "中国可能用稀土反击美国芯片法案，SpaceX明年可能买下Nvidia三分之一的芯片，Anthropic新模型成本大降后强力反弹。深度段讲Bloomberg Big Take的美国人口转折。",
+  "link": null,
+  "bytes": 15974208,
+  "duration": "00:21:40",
+  "guid": "kaylee-2026-12-24-brief-726dcc5c",
+  "pubDate": "Thu, 24 Dec 2026 06:34:38 +1000",
+  "pubDate_iso": "2026-12-24T06:34:38.678857+10:00"
  }
 ]
