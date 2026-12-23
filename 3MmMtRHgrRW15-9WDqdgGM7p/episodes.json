@@ -110,5 +110,19 @@
   "guid": "kaylee-2026-12-22-wn-pm-809d7f8c",
   "pubDate": "Wed, 23 Dec 2026 08:48:55 +1000",
   "pubDate_iso": "2026-12-23T08:48:55.824058+10:00"
+ },
+ {
+  "id": "2026-12-23-wn-am",
+  "type": "wn-am",
+  "date": "2026-12-23",
+  "file": "2026-12-23-wn-am.mp3",
+  "title": "What's News 中文版｜早间版 12月23日｜商务部推迟将数十家被标记企业列入黑名单",
+  "desc": "12月23日早间版。商务部长Howard Lutnick指责Trump政府的对华贸易团队推迟把数十家涉嫌违反出口管制法的企业加入美国黑名单。另外，一家由有权势的Emirati王室成员支持的实体退出其在President Trump的World Liberty Financial中49%的股份，UAE准备面对民主党人对其投资时机的质询。奥斯卡获奖演员兼导演Clint Eastwood以塑造沉默坚韧形象和美国西部形象闻名，享年96岁去世。Daniel Bach主持。本集为中文逐句翻译与AI配音，非WSJ官方出品。原节目链接见下方。",
+  "link": "https://www.wsj.com/podcasts/whats-news/commerce-delayed-blacklisting-dozens-of-flagged-firms/A7F76698-09E3-4DD0-B7C8-506C3ACB3DA0",
+  "bytes": 8476389,
+  "duration": "00:11:16",
+  "guid": "kaylee-2026-12-23-wn-am-7146bd59",
+  "pubDate": "Wed, 23 Dec 2026 22:47:43 +1000",
+  "pubDate_iso": "2026-12-23T22:47:43.928628+10:00"
  }
 ]
