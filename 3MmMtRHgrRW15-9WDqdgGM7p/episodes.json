@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-21-brief",
-  "type": "brief",
-  "date": "2026-12-21",
-  "file": "2026-12-21-brief.mp3",
-  "title": "美股晨间新闻｜12月21日｜Anthropic冲进Nasdaq-100，AI账单让Fed头疼",
-  "desc": "Anthropic市值站上两万亿美元并进入Nasdaq-100，Micron创纪录却下跌，AI投资开始推高通胀。",
-  "link": null,
-  "bytes": 15927070,
-  "duration": "00:21:36",
-  "guid": "kaylee-2026-12-21-brief-d8fdb19c",
-  "pubDate": "Mon, 21 Dec 2026 06:40:41 +1000",
-  "pubDate_iso": "2026-12-21T06:40:41.583611+10:00"
- },
- {
   "id": "2026-12-21-wn-am",
   "type": "wn-am",
   "date": "2026-12-21",
@@ -124,5 +110,19 @@
   "guid": "kaylee-2026-12-24-brief-726dcc5c",
   "pubDate": "Thu, 24 Dec 2026 06:34:38 +1000",
   "pubDate_iso": "2026-12-24T06:34:38.678857+10:00"
+ },
+ {
+  "id": "2026-12-23-wn-pm",
+  "type": "wn-pm",
+  "date": "2026-12-23",
+  "file": "2026-12-23-wn-pm.mp3",
+  "title": "What's News 中文版｜晚间版 12月23日｜SpaceX承认限制乌克兰无人机速度",
+  "desc": "SpaceX首次表示，它是Ukraine无人机放慢背后的原因，这激怒了Kyiv和美国议员。另外，《华尔街日报》市场记者Jack Pitcher讨论为什么对网络攻击的担忧正在增长，以及为什么这拖累了银行股。杂货变得更贵了，但你家附近的杂货商并没有受益，记者Rebecca Cadenhead解释，正是由于那些高价格，购物者正在改变他们的习惯。\n原节目：WSJ What's News「SpaceX Acknowledges Throttling Ukrainian Drones」（美东12月23日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/spacex-acknowledges-throttling-ukrainian-drones/9044EF50-A488-43AF-8CF1-9BE50B142F5D",
+  "link": "https://www.wsj.com/podcasts/whats-news/spacex-acknowledges-throttling-ukrainian-drones/9044EF50-A488-43AF-8CF1-9BE50B142F5D",
+  "bytes": 9841482,
+  "duration": "00:13:10",
+  "guid": "kaylee-2026-12-23-wn-pm-6d2089f0",
+  "pubDate": "Thu, 24 Dec 2026 08:48:55 +1000",
+  "pubDate_iso": "2026-12-24T08:48:55.000324+10:00"
  }
 ]
