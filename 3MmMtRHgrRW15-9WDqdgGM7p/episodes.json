@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-20-wn-sun",
-  "type": "wn-sun",
-  "date": "2026-12-20",
-  "file": "2026-12-20-wn-sun.mp3",
-  "title": "What's News 中文版｜周日特别版 12月20日｜全球三分之一的东西现在由中国制造",
-  "desc": "中国现在占全球制造业约30%，而2000年只有5%。即使美国试图通过关税反击中国的主导地位，Beijing仍加倍生产更多钢铁、电池和其他商品并销往海外。《华尔街日报》高级记者Brian Spegele和亚洲商业记者Stu Woo与Luke Vargas一起讨论，中国如何巩固其作为世界唯一制造业超级大国的地位，以及为什么其他国家难以追赶。\n原节目：WSJ What's News「A Third of Everything Is Now Made in China」（美东12月20日 sun）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/a-third-of-everything-is-now-made-in-china/149207EA-7F6F-4AB5-928D-8A64669022AF",
-  "link": "https://www.wsj.com/podcasts/whats-news/a-third-of-everything-is-now-made-in-china/149207EA-7F6F-4AB5-928D-8A64669022AF",
-  "bytes": 12965188,
-  "duration": "00:17:30",
-  "guid": "kaylee-2026-12-20-wn-sun-2e6abfcd",
-  "pubDate": "Sun, 20 Dec 2026 22:48:17 +1000",
-  "pubDate_iso": "2026-12-20T22:48:17.810735+10:00"
- },
- {
   "id": "2026-12-21-brief",
   "type": "brief",
   "date": "2026-12-21",
