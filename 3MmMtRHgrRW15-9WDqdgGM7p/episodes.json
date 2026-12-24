@@ -1,33 +1,5 @@
 [
  {
-  "id": "2026-12-21-wn-am",
-  "type": "wn-am",
-  "date": "2026-12-21",
-  "file": "2026-12-21-wn-am.mp3",
-  "title": "What's News 中文版｜早间版 12月21日｜国会中断65年国防法案连续通过纪录",
-  "desc": "12月21日早间版。参议院在假期休会前通过了具有里程碑意义的大学体育立法，但未能通过国防拨款法案，《华尔街日报》国家安全记者Marcus Weisgerber说，对Democrats来说最大的症结是Iran战争。另外，年轻的MAGA选民开始反对JD Vance，而RFK则表明支持这位副总统。Four Seasons歌手Frankie Valli去世，享年92岁。Daniel Bach主持。本集为中文逐句翻译与AI配音，非WSJ官方出品。",
-  "link": "https://www.wsj.com/podcasts/whats-news/congress-breaks-65-year-defense-bill-streak/7642285A-BF1B-4941-B576-311AB9CA1D05",
-  "bytes": 10015729,
-  "duration": "00:13:24",
-  "guid": "kaylee-2026-12-21-wn-am-7c713b02",
-  "pubDate": "Mon, 21 Dec 2026 22:54:05 +1000",
-  "pubDate_iso": "2026-12-21T22:54:05.018751+10:00"
- },
- {
-  "id": "2026-12-22-brief",
-  "type": "brief",
-  "date": "2026-12-22",
-  "file": "2026-12-22-brief.mp3",
-  "title": "美股晨间新闻｜12月22日｜Anthropic抽梯子，芯片出口要变法",
-  "desc": "Anthropic进入Nasdaq-100第一天大跌，Claude限制预训练研究引发抽梯子批评；参议院全票通过芯片出口法案；Amazon签下二十年核电长约并研究十二座小反应堆；Bloomberg深度分析AI借债如何推高所有人的利率。",
-  "link": null,
-  "bytes": 15809184,
-  "duration": "00:21:26",
-  "guid": "kaylee-2026-12-22-brief-31ddb9ec",
-  "pubDate": "Tue, 22 Dec 2026 06:35:22 +1000",
-  "pubDate_iso": "2026-12-22T06:35:22.963982+10:00"
- },
- {
   "id": "2026-12-21-wn-pm",
   "type": "wn-pm",
   "date": "2026-12-21",
@@ -124,5 +96,19 @@
   "guid": "kaylee-2026-12-23-wn-pm-6d2089f0",
   "pubDate": "Thu, 24 Dec 2026 08:48:55 +1000",
   "pubDate_iso": "2026-12-24T08:48:55.000324+10:00"
+ },
+ {
+  "id": "2026-12-25-brief",
+  "type": "brief",
+  "date": "2026-12-25",
+  "file": "2026-12-25-brief.mp3",
+  "title": "美股晨间新闻｜12月25日｜休战延长，芯片法案照签",
+  "desc": "中美贸易休战延长半年，Trump 却说芯片法案照签。Altman 请华盛顿设联邦 AI 机构，OpenAI 算力账单接近收入。SpaceX 限速乌克兰 Starlink，Tesla 交付首辆 Cybercab。深度段讲 AI 分身与 Meta 眼镜禁售。",
+  "link": null,
+  "bytes": 24206151,
+  "duration": "00:33:37",
+  "guid": "kaylee-2026-12-25-brief-7e8eaaf8",
+  "pubDate": "Fri, 25 Dec 2026 06:44:43 +1000",
+  "pubDate_iso": "2026-12-25T06:44:43.326057+10:00"
  }
 ]

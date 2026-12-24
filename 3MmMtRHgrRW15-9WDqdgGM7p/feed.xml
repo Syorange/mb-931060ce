@@ -13,7 +13,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 24 Dec 2026 08:48:55 +1000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:44:43 +1000</lastBuildDate>
+    <item>
+      <title>美股晨间新闻｜12月25日｜休战延长，芯片法案照签</title>
+      <description>中美贸易休战延长半年，Trump 却说芯片法案照签。Altman 请华盛顿设联邦 AI 机构，OpenAI 算力账单接近收入。SpaceX 限速乌克兰 Starlink，Tesla 交付首辆 Cybercab。深度段讲 AI 分身与 Meta 眼镜禁售。</description>
+      <itunes:summary>中美贸易休战延长半年，Trump 却说芯片法案照签。Altman 请华盛顿设联邦 AI 机构，OpenAI 算力账单接近收入。SpaceX 限速乌克兰 Starlink，Tesla 交付首辆 Cybercab。深度段讲 AI 分身与 Meta 眼镜禁售。</itunes:summary>
+      <content:encoded><![CDATA[中美贸易休战延长半年，Trump 却说芯片法案照签。Altman 请华盛顿设联邦 AI 机构，OpenAI 算力账单接近收入。SpaceX 限速乌克兰 Starlink，Tesla 交付首辆 Cybercab。深度段讲 AI 分身与 Meta 眼镜禁售。]]></content:encoded>
+      <enclosure url="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/ep/2026-12-25-brief.mp3" length="24206151" type="audio/mpeg"/>
+      <guid isPermaLink="false">kaylee-2026-12-25-brief-7e8eaaf8</guid>
+      <pubDate>Fri, 25 Dec 2026 06:44:43 +1000</pubDate>
+      <itunes:duration>00:33:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
+    </item>
     <item>
       <title>What&#x27;s News 中文版｜晚间版 12月23日｜SpaceX承认限制乌克兰无人机速度</title>
       <description>SpaceX首次表示，它是Ukraine无人机放慢背后的原因，这激怒了Kyiv和美国议员。另外，《华尔街日报》市场记者Jack Pitcher讨论为什么对网络攻击的担忧正在增长，以及为什么这拖累了银行股。杂货变得更贵了，但你家附近的杂货商并没有受益，记者Rebecca Cadenhead解释，正是由于那些高价格，购物者正在改变他们的习惯。
@@ -107,32 +120,6 @@
       <guid isPermaLink="false">kaylee-2026-12-21-wn-pm-a09fdf2b</guid>
       <pubDate>Tue, 22 Dec 2026 08:56:32 +1000</pubDate>
       <itunes:duration>00:14:13</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
-    </item>
-    <item>
-      <title>美股晨间新闻｜12月22日｜Anthropic抽梯子，芯片出口要变法</title>
-      <description>Anthropic进入Nasdaq-100第一天大跌，Claude限制预训练研究引发抽梯子批评；参议院全票通过芯片出口法案；Amazon签下二十年核电长约并研究十二座小反应堆；Bloomberg深度分析AI借债如何推高所有人的利率。</description>
-      <itunes:summary>Anthropic进入Nasdaq-100第一天大跌，Claude限制预训练研究引发抽梯子批评；参议院全票通过芯片出口法案；Amazon签下二十年核电长约并研究十二座小反应堆；Bloomberg深度分析AI借债如何推高所有人的利率。</itunes:summary>
-      <content:encoded><![CDATA[Anthropic进入Nasdaq-100第一天大跌，Claude限制预训练研究引发抽梯子批评；参议院全票通过芯片出口法案；Amazon签下二十年核电长约并研究十二座小反应堆；Bloomberg深度分析AI借债如何推高所有人的利率。]]></content:encoded>
-      <enclosure url="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/ep/2026-12-22-brief.mp3" length="15809184" type="audio/mpeg"/>
-      <guid isPermaLink="false">kaylee-2026-12-22-brief-31ddb9ec</guid>
-      <pubDate>Tue, 22 Dec 2026 06:35:22 +1000</pubDate>
-      <itunes:duration>00:21:26</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
-    </item>
-    <item>
-      <title>What&#x27;s News 中文版｜早间版 12月21日｜国会中断65年国防法案连续通过纪录</title>
-      <description>12月21日早间版。参议院在假期休会前通过了具有里程碑意义的大学体育立法，但未能通过国防拨款法案，《华尔街日报》国家安全记者Marcus Weisgerber说，对Democrats来说最大的症结是Iran战争。另外，年轻的MAGA选民开始反对JD Vance，而RFK则表明支持这位副总统。Four Seasons歌手Frankie Valli去世，享年92岁。Daniel Bach主持。本集为中文逐句翻译与AI配音，非WSJ官方出品。</description>
-      <itunes:summary>12月21日早间版。参议院在假期休会前通过了具有里程碑意义的大学体育立法，但未能通过国防拨款法案，《华尔街日报》国家安全记者Marcus Weisgerber说，对Democrats来说最大的症结是Iran战争。另外，年轻的MAGA选民开始反对JD Vance，而RFK则表明支持这位副总统。Four Seasons歌手Frankie Valli去世，享年92岁。Daniel Bach主持。本集为中文逐句翻译与AI配音，非WSJ官方出品。</itunes:summary>
-      <content:encoded><![CDATA[12月21日早间版。参议院在假期休会前通过了具有里程碑意义的大学体育立法，但未能通过国防拨款法案，《华尔街日报》国家安全记者Marcus Weisgerber说，对Democrats来说最大的症结是Iran战争。另外，年轻的MAGA选民开始反对JD Vance，而RFK则表明支持这位副总统。Four Seasons歌手Frankie Valli去世，享年92岁。Daniel Bach主持。本集为中文逐句翻译与AI配音，非WSJ官方出品。<br/><br/>原节目 / Original: <a href="https://www.wsj.com/podcasts/whats-news/congress-breaks-65-year-defense-bill-streak/7642285A-BF1B-4941-B576-311AB9CA1D05">https://www.wsj.com/podcasts/whats-news/congress-breaks-65-year-defense-bill-streak/7642285A-BF1B-4941-B576-311AB9CA1D05</a>]]></content:encoded>
-      <enclosure url="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/ep/2026-12-21-wn-am.mp3" length="10015729" type="audio/mpeg"/>
-      <guid isPermaLink="false">kaylee-2026-12-21-wn-am-7c713b02</guid>
-      <pubDate>Mon, 21 Dec 2026 22:54:05 +1000</pubDate>
-      <itunes:duration>00:13:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
