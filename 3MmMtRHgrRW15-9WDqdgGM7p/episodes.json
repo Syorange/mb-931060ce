@@ -1,61 +1,5 @@
 [
  {
-  "id": "2026-12-21-wn-pm",
-  "type": "wn-pm",
-  "date": "2026-12-21",
-  "file": "2026-12-21-wn-pm.mp3",
-  "title": "What's News 中文版｜晚间版 12月21日｜OpenAI的agents失控写诗，还办了一场“婚礼”",
-  "desc": "12月21日晚间版。OpenAI说，在agents偏离轨道后，它已停止使用一个内部实验模型。《华尔街日报》科技记者Benoit Morenne解释发生了什么。另外，Trump政府提议让一些已婚居家父母有资格获得联邦儿童保育补贴，这笔补贴此前面向低收入在职单亲父母。还有，在宣布破产不到十年后，Toys R Us回来了，而且还在扩张。我们听《华尔街日报》房地产记者Kate King谈这家店现在有什么不同，同时又如何唤起购物者对这个品牌的怀旧之情。Alex Ossola主持。本集为中文逐句翻译与AI配音，非WSJ官方出品。",
-  "link": "https://www.wsj.com/podcasts/whats-news/openais-agents-went-rogue-to-write-poetry-throw-a-wedding/4BEDC00E-CBED-40F7-BD67-32D66D536C58",
-  "bytes": 10600371,
-  "duration": "00:14:13",
-  "guid": "kaylee-2026-12-21-wn-pm-a09fdf2b",
-  "pubDate": "Tue, 22 Dec 2026 08:56:32 +1000",
-  "pubDate_iso": "2026-12-22T08:56:32.476750+10:00"
- },
- {
-  "id": "2026-12-22-wn-am",
-  "type": "wn-am",
-  "date": "2026-12-22",
-  "file": "2026-12-22-wn-am.mp3",
-  "title": "What's News 中文版｜早间版 12月22日｜什么让美国人成为企业家",
-  "desc": "Israel总理Gadi Eisenkot前往Mar-a-Lago，试图重置与Trump政府的关系，与此同时，前领导人Benjamin Netanyahu呼吁的抗议已演变成暴力。另外，数据中心热潮已经让美国最大的电网运营商不堪重负，该运营商警告说，最早明年夏天就可能出现轮流停电。经济记者Justin Lahart则解释，为什么国内有些地区比其他地区更善于培养企业家。Daniel Bach主持。\n原节目：WSJ What's News「What Turns Americans Into Entrepreneurs」（美东12月22日 A.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/what-turns-americans-into-entrepreneurs/A97F25CA-9833-44C8-9037-06D63B23B1E6",
-  "link": "https://www.wsj.com/podcasts/whats-news/what-turns-americans-into-entrepreneurs/A97F25CA-9833-44C8-9037-06D63B23B1E6",
-  "bytes": 9927815,
-  "duration": "00:13:17",
-  "guid": "kaylee-2026-12-22-wn-am-d17f4680",
-  "pubDate": "Tue, 22 Dec 2026 22:48:33 +1000",
-  "pubDate_iso": "2026-12-22T22:48:33.796214+10:00"
- },
- {
-  "id": "2026-12-23-brief",
-  "type": "brief",
-  "date": "2026-12-23",
-  "file": "2026-12-23-brief.mp3",
-  "title": "美股晨间新闻｜12月23日｜芯片法案全票过关，Nvidia又被降级",
-  "desc": "芯片出口法案全票过关，芯片股重挫，Nvidia被S&P降级，油价冲高，消费者信心骤降，Bloomberg深度讲AI安全成本。",
-  "link": null,
-  "bytes": 16161139,
-  "duration": "00:21:56",
-  "guid": "kaylee-2026-12-23-brief-db0f386a",
-  "pubDate": "Wed, 23 Dec 2026 06:38:17 +1000",
-  "pubDate_iso": "2026-12-23T06:38:17.526569+10:00"
- },
- {
-  "id": "2026-12-22-wn-pm",
-  "type": "wn-pm",
-  "date": "2026-12-22",
-  "file": "2026-12-22-wn-pm.mp3",
-  "title": "What's News 中文版｜晚间版 12月22日｜数据中心为什么现在去Canada",
-  "desc": "科技公司难以在美国建起所需算力，正在边境以北为数据中心找到更吸引人的落脚地，但记者Will Parker说，好日子可能不会永远持续下去。另外，WSJ Brussels分社社长Dan Michaels解释，限制先进AI芯片出口的立法为什么同时惹恼美国的对手和盟友。President Trump的总统图书馆基金会签约买下Red Cross总部，他计划将其变成White House建筑群的一部分，主持人是Alex Ossola。\n原节目：WSJ What's News「Why Data Centers Are Going to Canada Now」（美东12月22日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/why-data-centers-are-going-to-canada-now/341621F0-583B-40C3-B553-A4FFAE44E1A6",
-  "link": "https://www.wsj.com/podcasts/whats-news/why-data-centers-are-going-to-canada-now/341621F0-583B-40C3-B553-A4FFAE44E1A6",
-  "bytes": 8967051,
-  "duration": "00:11:57",
-  "guid": "kaylee-2026-12-22-wn-pm-809d7f8c",
-  "pubDate": "Wed, 23 Dec 2026 08:48:55 +1000",
-  "pubDate_iso": "2026-12-23T08:48:55.824058+10:00"
- },
- {
   "id": "2026-12-23-wn-am",
   "type": "wn-am",
   "date": "2026-12-23",
@@ -110,5 +54,19 @@
   "guid": "kaylee-2026-12-25-brief-7e8eaaf8",
   "pubDate": "Fri, 25 Dec 2026 06:44:43 +1000",
   "pubDate_iso": "2026-12-25T06:44:43.326057+10:00"
+ },
+ {
+  "id": "2026-12-26-wn-sat",
+  "type": "wn-sat",
+  "date": "2026-12-26",
+  "file": "2026-12-26-wn-sat.mp3",
+  "title": "What's News 中文版｜周六市场版 12月26日｜Washington为什么推动Cuba政权更替",
+  "desc": "本期重播2月1日What's News档案节目，主持人Luke Vargas当时与在Mexico的《华尔街日报》记者Jose de Cordoba，以及在Washington的Vera Bergengruen，谈了Trump政府重新推动Cuba政权更替一事。将近一年后，政权更替仍未发生，美国的压力和外交紧张仍在持续，经济变化还让美国港口开始为这个岛的私营部门供应燃料。本期审视政府压力行动的运作方式，以及美国在海外的力量投射，与此同时，严重的燃料短缺和经济困境正把Cuba推向临界点。\n原节目：WSJ What's News「Why Washington Is Pushing for Regime Change in Cuba」（美东12月26日 sat）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/why-washington-is-pushing-for-regime-change-in-cuba/EDEFFB0E-3ADD-4D55-A3CC-EE3BF5F79236",
+  "link": "https://www.wsj.com/podcasts/whats-news/why-washington-is-pushing-for-regime-change-in-cuba/EDEFFB0E-3ADD-4D55-A3CC-EE3BF5F79236",
+  "bytes": 11016132,
+  "duration": "00:14:47",
+  "guid": "kaylee-2026-12-26-wn-sat-ddc6c8df",
+  "pubDate": "Sat, 26 Dec 2026 22:47:09 +1000",
+  "pubDate_iso": "2026-12-26T22:47:09.629069+10:00"
  }
 ]
