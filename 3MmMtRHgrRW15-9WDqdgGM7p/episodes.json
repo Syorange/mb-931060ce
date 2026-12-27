@@ -1,47 +1,5 @@
 [
  {
-  "id": "2026-12-23-wn-am",
-  "type": "wn-am",
-  "date": "2026-12-23",
-  "file": "2026-12-23-wn-am.mp3",
-  "title": "What's News 中文版｜早间版 12月23日｜商务部推迟将数十家被标记企业列入黑名单",
-  "desc": "12月23日早间版。商务部长Howard Lutnick指责Trump政府的对华贸易团队推迟把数十家涉嫌违反出口管制法的企业加入美国黑名单。另外，一家由有权势的Emirati王室成员支持的实体退出其在President Trump的World Liberty Financial中49%的股份，UAE准备面对民主党人对其投资时机的质询。奥斯卡获奖演员兼导演Clint Eastwood以塑造沉默坚韧形象和美国西部形象闻名，享年96岁去世。Daniel Bach主持。本集为中文逐句翻译与AI配音，非WSJ官方出品。原节目链接见下方。",
-  "link": "https://www.wsj.com/podcasts/whats-news/commerce-delayed-blacklisting-dozens-of-flagged-firms/A7F76698-09E3-4DD0-B7C8-506C3ACB3DA0",
-  "bytes": 8476389,
-  "duration": "00:11:16",
-  "guid": "kaylee-2026-12-23-wn-am-7146bd59",
-  "pubDate": "Wed, 23 Dec 2026 22:47:43 +1000",
-  "pubDate_iso": "2026-12-23T22:47:43.928628+10:00"
- },
- {
-  "id": "2026-12-24-brief",
-  "type": "brief",
-  "date": "2026-12-24",
-  "file": "2026-12-24-brief.mp3",
-  "title": "美股晨间新闻｜12月24日｜中国稀土反击芯片法案，SpaceX买下Nvidia三分之一",
-  "desc": "中国可能用稀土反击美国芯片法案，SpaceX明年可能买下Nvidia三分之一的芯片，Anthropic新模型成本大降后强力反弹。深度段讲Bloomberg Big Take的美国人口转折。",
-  "link": null,
-  "bytes": 15974208,
-  "duration": "00:21:40",
-  "guid": "kaylee-2026-12-24-brief-726dcc5c",
-  "pubDate": "Thu, 24 Dec 2026 06:34:38 +1000",
-  "pubDate_iso": "2026-12-24T06:34:38.678857+10:00"
- },
- {
-  "id": "2026-12-23-wn-pm",
-  "type": "wn-pm",
-  "date": "2026-12-23",
-  "file": "2026-12-23-wn-pm.mp3",
-  "title": "What's News 中文版｜晚间版 12月23日｜SpaceX承认限制乌克兰无人机速度",
-  "desc": "SpaceX首次表示，它是Ukraine无人机放慢背后的原因，这激怒了Kyiv和美国议员。另外，《华尔街日报》市场记者Jack Pitcher讨论为什么对网络攻击的担忧正在增长，以及为什么这拖累了银行股。杂货变得更贵了，但你家附近的杂货商并没有受益，记者Rebecca Cadenhead解释，正是由于那些高价格，购物者正在改变他们的习惯。\n原节目：WSJ What's News「SpaceX Acknowledges Throttling Ukrainian Drones」（美东12月23日 P.M. Edition）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/spacex-acknowledges-throttling-ukrainian-drones/9044EF50-A488-43AF-8CF1-9BE50B142F5D",
-  "link": "https://www.wsj.com/podcasts/whats-news/spacex-acknowledges-throttling-ukrainian-drones/9044EF50-A488-43AF-8CF1-9BE50B142F5D",
-  "bytes": 9841482,
-  "duration": "00:13:10",
-  "guid": "kaylee-2026-12-23-wn-pm-6d2089f0",
-  "pubDate": "Thu, 24 Dec 2026 08:48:55 +1000",
-  "pubDate_iso": "2026-12-24T08:48:55.000324+10:00"
- },
- {
   "id": "2026-12-25-brief",
   "type": "brief",
   "date": "2026-12-25",
@@ -68,5 +26,19 @@
   "guid": "kaylee-2026-12-26-wn-sat-ddc6c8df",
   "pubDate": "Sat, 26 Dec 2026 22:47:09 +1000",
   "pubDate_iso": "2026-12-26T22:47:09.629069+10:00"
+ },
+ {
+  "id": "2026-12-27-wn-sun",
+  "type": "wn-sun",
+  "date": "2026-12-27",
+  "file": "2026-12-27-wn-sun.mp3",
+  "title": "What's News 中文版｜周日特别版 12月27日｜2026年股市的赢家和输家",
+  "desc": "今年哪些股票是市场表现最好的，哪些又跑输了S&P 500？在这一期WSJ的Take On the Week播客里，主持人Miriam Gottfried和Telis Demos，与投资专栏作家Spencer Jakab和Heard on the Street编辑Aaron Back一起，讨论这一年的市场。他们还谈了自己对2027年市场前景的最佳预测。本集为中文逐句翻译与AI配音，非WSJ官方出品。",
+  "link": "https://www.wsj.com/podcasts/whats-news/the-stock-market-winners-and-losers-of-2026/8BD9CDFB-222A-4044-96EB-794D53CAF06D",
+  "bytes": 22191026,
+  "duration": "00:36:21",
+  "guid": "kaylee-2026-12-27-wn-sun-b83baece",
+  "pubDate": "Mon, 28 Dec 2026 01:28:53 +1000",
+  "pubDate_iso": "2026-12-28T01:28:53.965510+10:00"
  }
 ]
