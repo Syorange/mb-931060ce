@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-25-brief",
-  "type": "brief",
-  "date": "2026-12-25",
-  "file": "2026-12-25-brief.mp3",
-  "title": "美股晨间新闻｜12月25日｜休战延长，芯片法案照签",
-  "desc": "中美贸易休战延长半年，Trump 却说芯片法案照签。Altman 请华盛顿设联邦 AI 机构，OpenAI 算力账单接近收入。SpaceX 限速乌克兰 Starlink，Tesla 交付首辆 Cybercab。深度段讲 AI 分身与 Meta 眼镜禁售。",
-  "link": null,
-  "bytes": 24206151,
-  "duration": "00:33:37",
-  "guid": "kaylee-2026-12-25-brief-7e8eaaf8",
-  "pubDate": "Fri, 25 Dec 2026 06:44:43 +1000",
-  "pubDate_iso": "2026-12-25T06:44:43.326057+10:00"
- },
- {
   "id": "2026-12-26-wn-sat",
   "type": "wn-sat",
   "date": "2026-12-26",
@@ -40,5 +26,19 @@
   "guid": "kaylee-2026-12-27-wn-sun-b83baece",
   "pubDate": "Mon, 28 Dec 2026 01:28:53 +1000",
   "pubDate_iso": "2026-12-28T01:28:53.965510+10:00"
+ },
+ {
+  "id": "2026-12-29-brief",
+  "type": "brief",
+  "date": "2026-12-29",
+  "file": "2026-12-29-brief.mp3",
+  "title": "美股晨间新闻｜12月29日｜古巴空袭与芯片法案，AI的账开始算利息",
+  "desc": "美国空袭古巴，芯片法案不签也会在元旦生效，Amazon 开始和 Meta 与 OpenAI 谈购物助手。深度段讲 AI 数据中心债务保险成本创纪录，快讯含假期消费，Coinbase 被盗与 Buffett 家族接管投票权。",
+  "link": null,
+  "bytes": 24242983,
+  "duration": "00:33:11",
+  "guid": "kaylee-2026-12-29-brief-e97bb18d",
+  "pubDate": "Tue, 29 Dec 2026 06:40:18 +1000",
+  "pubDate_iso": "2026-12-29T06:40:18.705592+10:00"
  }
 ]

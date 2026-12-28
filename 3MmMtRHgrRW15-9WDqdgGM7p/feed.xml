@@ -13,7 +13,20 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 28 Dec 2026 01:29:17 +1000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:40:18 +1000</lastBuildDate>
+    <item>
+      <title>美股晨间新闻｜12月29日｜古巴空袭与芯片法案，AI的账开始算利息</title>
+      <description>美国空袭古巴，芯片法案不签也会在元旦生效，Amazon 开始和 Meta 与 OpenAI 谈购物助手。深度段讲 AI 数据中心债务保险成本创纪录，快讯含假期消费，Coinbase 被盗与 Buffett 家族接管投票权。</description>
+      <itunes:summary>美国空袭古巴，芯片法案不签也会在元旦生效，Amazon 开始和 Meta 与 OpenAI 谈购物助手。深度段讲 AI 数据中心债务保险成本创纪录，快讯含假期消费，Coinbase 被盗与 Buffett 家族接管投票权。</itunes:summary>
+      <content:encoded><![CDATA[美国空袭古巴，芯片法案不签也会在元旦生效，Amazon 开始和 Meta 与 OpenAI 谈购物助手。深度段讲 AI 数据中心债务保险成本创纪录，快讯含假期消费，Coinbase 被盗与 Buffett 家族接管投票权。]]></content:encoded>
+      <enclosure url="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/ep/2026-12-29-brief.mp3" length="24242983" type="audio/mpeg"/>
+      <guid isPermaLink="false">kaylee-2026-12-29-brief-e97bb18d</guid>
+      <pubDate>Tue, 29 Dec 2026 06:40:18 +1000</pubDate>
+      <itunes:duration>00:33:11</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
+    </item>
     <item>
       <title>What&#x27;s News 中文版｜周日特别版 12月27日｜2026年股市的赢家和输家</title>
       <description>今年哪些股票是市场表现最好的，哪些又跑输了S&amp;P 500？在这一期WSJ的Take On the Week播客里，主持人Miriam Gottfried和Telis Demos，与投资专栏作家Spencer Jakab和Heard on the Street编辑Aaron Back一起，讨论这一年的市场。他们还谈了自己对2027年市场前景的最佳预测。本集为中文逐句翻译与AI配音，非WSJ官方出品。</description>
@@ -38,19 +51,6 @@
       <guid isPermaLink="false">kaylee-2026-12-26-wn-sat-ddc6c8df</guid>
       <pubDate>Sat, 26 Dec 2026 22:47:09 +1000</pubDate>
       <itunes:duration>00:14:47</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
-    </item>
-    <item>
-      <title>美股晨间新闻｜12月25日｜休战延长，芯片法案照签</title>
-      <description>中美贸易休战延长半年，Trump 却说芯片法案照签。Altman 请华盛顿设联邦 AI 机构，OpenAI 算力账单接近收入。SpaceX 限速乌克兰 Starlink，Tesla 交付首辆 Cybercab。深度段讲 AI 分身与 Meta 眼镜禁售。</description>
-      <itunes:summary>中美贸易休战延长半年，Trump 却说芯片法案照签。Altman 请华盛顿设联邦 AI 机构，OpenAI 算力账单接近收入。SpaceX 限速乌克兰 Starlink，Tesla 交付首辆 Cybercab。深度段讲 AI 分身与 Meta 眼镜禁售。</itunes:summary>
-      <content:encoded><![CDATA[中美贸易休战延长半年，Trump 却说芯片法案照签。Altman 请华盛顿设联邦 AI 机构，OpenAI 算力账单接近收入。SpaceX 限速乌克兰 Starlink，Tesla 交付首辆 Cybercab。深度段讲 AI 分身与 Meta 眼镜禁售。]]></content:encoded>
-      <enclosure url="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/ep/2026-12-25-brief.mp3" length="24206151" type="audio/mpeg"/>
-      <guid isPermaLink="false">kaylee-2026-12-25-brief-7e8eaaf8</guid>
-      <pubDate>Fri, 25 Dec 2026 06:44:43 +1000</pubDate>
-      <itunes:duration>00:33:37</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
