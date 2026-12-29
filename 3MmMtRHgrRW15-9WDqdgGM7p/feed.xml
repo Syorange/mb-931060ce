@@ -2,58 +2,56 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Kaylee 美股晨间新闻</title>
-    <link>https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/</link>
-    <atom:link href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://syorange.github.io/mb-931060ce/</link>
+    <atom:link href="https://syorange.github.io/mb-931060ce/feed.xml" rel="self" type="application/rss+xml"/>
     <language>zh-cn</language>
     <description>私人订阅，仅供个人收听。包含两档节目：①「美股晨间新闻」每个工作日早上8点前更新；②「What&#x27;s News 中文版」——WSJ What&#x27;s News 每期（早间版、晚间版及周末版）的中文逐句翻译配音版，原节目发布后尽快更新，由AI翻译配音，非WSJ官方出品。</description>
     <itunes:summary>私人订阅，仅供个人收听。包含两档节目：①「美股晨间新闻」每个工作日早上8点前更新；②「What&#x27;s News 中文版」——WSJ What&#x27;s News 每期（早间版、晚间版及周末版）的中文逐句翻译配音版，原节目发布后尽快更新，由AI翻译配音，非WSJ官方出品。</itunes:summary>
     <itunes:author>Kaylee 美股晨间新闻</itunes:author>
-    <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
+    <itunes:image href="https://syorange.github.io/mb-931060ce/cover.jpg"/>
     <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 29 Dec 2026 06:40:18 +1000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:39:15 +1000</lastBuildDate>
+    <item>
+      <title>美股晨间新闻｜12月30日｜Gemini代码被盗，五位AI大佬被叫去国会</title>
+      <description>Gemini代码圣诞假期被盗，五位AI公司负责人二月赴国会听证，十年期美债收益率站上百分之五。深度段讲美国最大电网买不够未来的电，快讯含IonQ加入指数与蚂蚁机器人融资。</description>
+      <itunes:summary>Gemini代码圣诞假期被盗，五位AI公司负责人二月赴国会听证，十年期美债收益率站上百分之五。深度段讲美国最大电网买不够未来的电，快讯含IonQ加入指数与蚂蚁机器人融资。</itunes:summary>
+      <content:encoded><![CDATA[Gemini代码圣诞假期被盗，五位AI公司负责人二月赴国会听证，十年期美债收益率站上百分之五。深度段讲美国最大电网买不够未来的电，快讯含IonQ加入指数与蚂蚁机器人融资。]]></content:encoded>
+      <enclosure url="https://syorange.github.io/mb-931060ce/ep/2026-12-30-brief.mp3" length="23396396" type="audio/mpeg"/>
+      <guid isPermaLink="false">kaylee-2026-12-30-brief-b7229929</guid>
+      <pubDate>Wed, 30 Dec 2026 06:39:15 +1000</pubDate>
+      <itunes:duration>00:31:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://syorange.github.io/mb-931060ce/cover.jpg"/>
+    </item>
     <item>
       <title>美股晨间新闻｜12月29日｜古巴空袭与芯片法案，AI的账开始算利息</title>
       <description>美国空袭古巴，芯片法案不签也会在元旦生效，Amazon 开始和 Meta 与 OpenAI 谈购物助手。深度段讲 AI 数据中心债务保险成本创纪录，快讯含假期消费，Coinbase 被盗与 Buffett 家族接管投票权。</description>
       <itunes:summary>美国空袭古巴，芯片法案不签也会在元旦生效，Amazon 开始和 Meta 与 OpenAI 谈购物助手。深度段讲 AI 数据中心债务保险成本创纪录，快讯含假期消费，Coinbase 被盗与 Buffett 家族接管投票权。</itunes:summary>
       <content:encoded><![CDATA[美国空袭古巴，芯片法案不签也会在元旦生效，Amazon 开始和 Meta 与 OpenAI 谈购物助手。深度段讲 AI 数据中心债务保险成本创纪录，快讯含假期消费，Coinbase 被盗与 Buffett 家族接管投票权。]]></content:encoded>
-      <enclosure url="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/ep/2026-12-29-brief.mp3" length="24242983" type="audio/mpeg"/>
+      <enclosure url="https://syorange.github.io/mb-931060ce/ep/2026-12-29-brief.mp3" length="24242983" type="audio/mpeg"/>
       <guid isPermaLink="false">kaylee-2026-12-29-brief-e97bb18d</guid>
       <pubDate>Tue, 29 Dec 2026 06:40:18 +1000</pubDate>
       <itunes:duration>00:33:11</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
+      <itunes:image href="https://syorange.github.io/mb-931060ce/cover.jpg"/>
     </item>
     <item>
       <title>What&#x27;s News 中文版｜周日特别版 12月27日｜2026年股市的赢家和输家</title>
       <description>今年哪些股票是市场表现最好的，哪些又跑输了S&amp;P 500？在这一期WSJ的Take On the Week播客里，主持人Miriam Gottfried和Telis Demos，与投资专栏作家Spencer Jakab和Heard on the Street编辑Aaron Back一起，讨论这一年的市场。他们还谈了自己对2027年市场前景的最佳预测。本集为中文逐句翻译与AI配音，非WSJ官方出品。</description>
       <itunes:summary>今年哪些股票是市场表现最好的，哪些又跑输了S&amp;P 500？在这一期WSJ的Take On the Week播客里，主持人Miriam Gottfried和Telis Demos，与投资专栏作家Spencer Jakab和Heard on the Street编辑Aaron Back一起，讨论这一年的市场。他们还谈了自己对2027年市场前景的最佳预测。本集为中文逐句翻译与AI配音，非WSJ官方出品。</itunes:summary>
       <content:encoded><![CDATA[今年哪些股票是市场表现最好的，哪些又跑输了S&amp;P 500？在这一期WSJ的Take On the Week播客里，主持人Miriam Gottfried和Telis Demos，与投资专栏作家Spencer Jakab和Heard on the Street编辑Aaron Back一起，讨论这一年的市场。他们还谈了自己对2027年市场前景的最佳预测。本集为中文逐句翻译与AI配音，非WSJ官方出品。<br/><br/>原节目 / Original: <a href="https://www.wsj.com/podcasts/whats-news/the-stock-market-winners-and-losers-of-2026/8BD9CDFB-222A-4044-96EB-794D53CAF06D">https://www.wsj.com/podcasts/whats-news/the-stock-market-winners-and-losers-of-2026/8BD9CDFB-222A-4044-96EB-794D53CAF06D</a>]]></content:encoded>
-      <enclosure url="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/ep/2026-12-27-wn-sun.mp3" length="22191026" type="audio/mpeg"/>
+      <enclosure url="https://syorange.github.io/mb-931060ce/ep/2026-12-27-wn-sun.mp3" length="22191026" type="audio/mpeg"/>
       <guid isPermaLink="false">kaylee-2026-12-27-wn-sun-b83baece</guid>
       <pubDate>Mon, 28 Dec 2026 01:28:53 +1000</pubDate>
       <itunes:duration>00:36:21</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
-    </item>
-    <item>
-      <title>What&#x27;s News 中文版｜周六市场版 12月26日｜Washington为什么推动Cuba政权更替</title>
-      <description>本期重播2月1日What&#x27;s News档案节目，主持人Luke Vargas当时与在Mexico的《华尔街日报》记者Jose de Cordoba，以及在Washington的Vera Bergengruen，谈了Trump政府重新推动Cuba政权更替一事。将近一年后，政权更替仍未发生，美国的压力和外交紧张仍在持续，经济变化还让美国港口开始为这个岛的私营部门供应燃料。本期审视政府压力行动的运作方式，以及美国在海外的力量投射，与此同时，严重的燃料短缺和经济困境正把Cuba推向临界点。
-原节目：WSJ What&#x27;s News「Why Washington Is Pushing for Regime Change in Cuba」（美东12月26日 sat）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/why-washington-is-pushing-for-regime-change-in-cuba/EDEFFB0E-3ADD-4D55-A3CC-EE3BF5F79236</description>
-      <itunes:summary>本期重播2月1日What&#x27;s News档案节目，主持人Luke Vargas当时与在Mexico的《华尔街日报》记者Jose de Cordoba，以及在Washington的Vera Bergengruen，谈了Trump政府重新推动Cuba政权更替一事。将近一年后，政权更替仍未发生，美国的压力和外交紧张仍在持续，经济变化还让美国港口开始为这个岛的私营部门供应燃料。本期审视政府压力行动的运作方式，以及美国在海外的力量投射，与此同时，严重的燃料短缺和经济困境正把Cuba推向临界点。
-原节目：WSJ What&#x27;s News「Why Washington Is Pushing for Regime Change in Cuba」（美东12月26日 sat）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/why-washington-is-pushing-for-regime-change-in-cuba/EDEFFB0E-3ADD-4D55-A3CC-EE3BF5F79236</itunes:summary>
-      <content:encoded><![CDATA[本期重播2月1日What&#x27;s News档案节目，主持人Luke Vargas当时与在Mexico的《华尔街日报》记者Jose de Cordoba，以及在Washington的Vera Bergengruen，谈了Trump政府重新推动Cuba政权更替一事。将近一年后，政权更替仍未发生，美国的压力和外交紧张仍在持续，经济变化还让美国港口开始为这个岛的私营部门供应燃料。本期审视政府压力行动的运作方式，以及美国在海外的力量投射，与此同时，严重的燃料短缺和经济困境正把Cuba推向临界点。<br/>原节目：WSJ What&#x27;s News「Why Washington Is Pushing for Regime Change in Cuba」（美东12月26日 sat）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/why-washington-is-pushing-for-regime-change-in-cuba/EDEFFB0E-3ADD-4D55-A3CC-EE3BF5F79236<br/><br/>原节目 / Original: <a href="https://www.wsj.com/podcasts/whats-news/why-washington-is-pushing-for-regime-change-in-cuba/EDEFFB0E-3ADD-4D55-A3CC-EE3BF5F79236">https://www.wsj.com/podcasts/whats-news/why-washington-is-pushing-for-regime-change-in-cuba/EDEFFB0E-3ADD-4D55-A3CC-EE3BF5F79236</a>]]></content:encoded>
-      <enclosure url="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/ep/2026-12-26-wn-sat.mp3" length="11016132" type="audio/mpeg"/>
-      <guid isPermaLink="false">kaylee-2026-12-26-wn-sat-ddc6c8df</guid>
-      <pubDate>Sat, 26 Dec 2026 22:47:09 +1000</pubDate>
-      <itunes:duration>00:14:47</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://syorange.github.io/mb-931060ce/3MmMtRHgrRW15-9WDqdgGM7p/cover.jpg"/>
+      <itunes:image href="https://syorange.github.io/mb-931060ce/cover.jpg"/>
     </item>
   </channel>
 </rss>

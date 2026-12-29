@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-26-wn-sat",
-  "type": "wn-sat",
-  "date": "2026-12-26",
-  "file": "2026-12-26-wn-sat.mp3",
-  "title": "What's News 中文版｜周六市场版 12月26日｜Washington为什么推动Cuba政权更替",
-  "desc": "本期重播2月1日What's News档案节目，主持人Luke Vargas当时与在Mexico的《华尔街日报》记者Jose de Cordoba，以及在Washington的Vera Bergengruen，谈了Trump政府重新推动Cuba政权更替一事。将近一年后，政权更替仍未发生，美国的压力和外交紧张仍在持续，经济变化还让美国港口开始为这个岛的私营部门供应燃料。本期审视政府压力行动的运作方式，以及美国在海外的力量投射，与此同时，严重的燃料短缺和经济困境正把Cuba推向临界点。\n原节目：WSJ What's News「Why Washington Is Pushing for Regime Change in Cuba」（美东12月26日 sat）。本集为原节目的中文逐句翻译与AI配音，略去广告，仅供个人收听，非WSJ官方出品。原节目链接：https://www.wsj.com/podcasts/whats-news/why-washington-is-pushing-for-regime-change-in-cuba/EDEFFB0E-3ADD-4D55-A3CC-EE3BF5F79236",
-  "link": "https://www.wsj.com/podcasts/whats-news/why-washington-is-pushing-for-regime-change-in-cuba/EDEFFB0E-3ADD-4D55-A3CC-EE3BF5F79236",
-  "bytes": 11016132,
-  "duration": "00:14:47",
-  "guid": "kaylee-2026-12-26-wn-sat-ddc6c8df",
-  "pubDate": "Sat, 26 Dec 2026 22:47:09 +1000",
-  "pubDate_iso": "2026-12-26T22:47:09.629069+10:00"
- },
- {
   "id": "2026-12-27-wn-sun",
   "type": "wn-sun",
   "date": "2026-12-27",
@@ -40,5 +26,19 @@
   "guid": "kaylee-2026-12-29-brief-e97bb18d",
   "pubDate": "Tue, 29 Dec 2026 06:40:18 +1000",
   "pubDate_iso": "2026-12-29T06:40:18.705592+10:00"
+ },
+ {
+  "id": "2026-12-30-brief",
+  "type": "brief",
+  "date": "2026-12-30",
+  "file": "2026-12-30-brief.mp3",
+  "title": "美股晨间新闻｜12月30日｜Gemini代码被盗，五位AI大佬被叫去国会",
+  "desc": "Gemini代码圣诞假期被盗，五位AI公司负责人二月赴国会听证，十年期美债收益率站上百分之五。深度段讲美国最大电网买不够未来的电，快讯含IonQ加入指数与蚂蚁机器人融资。",
+  "link": null,
+  "bytes": 23396396,
+  "duration": "00:31:58",
+  "guid": "kaylee-2026-12-30-brief-b7229929",
+  "pubDate": "Wed, 30 Dec 2026 06:39:15 +1000",
+  "pubDate_iso": "2026-12-30T06:39:15.307497+10:00"
  }
 ]
