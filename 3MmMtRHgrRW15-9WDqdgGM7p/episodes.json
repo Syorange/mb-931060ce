@@ -1,19 +1,5 @@
 [
  {
-  "id": "2026-12-27-wn-sun",
-  "type": "wn-sun",
-  "date": "2026-12-27",
-  "file": "2026-12-27-wn-sun.mp3",
-  "title": "What's News 中文版｜周日特别版 12月27日｜2026年股市的赢家和输家",
-  "desc": "今年哪些股票是市场表现最好的，哪些又跑输了S&P 500？在这一期WSJ的Take On the Week播客里，主持人Miriam Gottfried和Telis Demos，与投资专栏作家Spencer Jakab和Heard on the Street编辑Aaron Back一起，讨论这一年的市场。他们还谈了自己对2027年市场前景的最佳预测。本集为中文逐句翻译与AI配音，非WSJ官方出品。",
-  "link": "https://www.wsj.com/podcasts/whats-news/the-stock-market-winners-and-losers-of-2026/8BD9CDFB-222A-4044-96EB-794D53CAF06D",
-  "bytes": 22191026,
-  "duration": "00:36:21",
-  "guid": "kaylee-2026-12-27-wn-sun-b83baece",
-  "pubDate": "Mon, 28 Dec 2026 01:28:53 +1000",
-  "pubDate_iso": "2026-12-28T01:28:53.965510+10:00"
- },
- {
   "id": "2026-12-29-brief",
   "type": "brief",
   "date": "2026-12-29",
@@ -40,5 +26,19 @@
   "guid": "kaylee-2026-12-30-brief-b7229929",
   "pubDate": "Wed, 30 Dec 2026 06:39:15 +1000",
   "pubDate_iso": "2026-12-30T06:39:15.307497+10:00"
+ },
+ {
+  "id": "2026-12-31-brief",
+  "type": "brief",
+  "date": "2026-12-31",
+  "file": "2026-12-31-brief.mp3",
+  "title": "美股晨间新闻｜12月31日｜卖芯片的借钱给买芯片的，美联储还没加够",
+  "desc": "Oracle向Broadcom借钱买OpenAI自研芯片再租回，美联储纪要显示几乎所有官员认为还要加息，Trump称古巴武器可能来自伊朗但无证据。深度段讲中国消费与外卖补贴收窄，快讯含SpaceX月球卫星与Gucci道歉。",
+  "link": null,
+  "bytes": 23535413,
+  "duration": "00:32:12",
+  "guid": "kaylee-2026-12-31-brief-cc4f0dc3",
+  "pubDate": "Thu, 31 Dec 2026 06:41:37 +1000",
+  "pubDate_iso": "2026-12-31T06:41:37.026158+10:00"
  }
 ]
